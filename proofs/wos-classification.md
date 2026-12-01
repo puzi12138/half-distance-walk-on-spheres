@@ -29,6 +29,8 @@ T_\varepsilon=(N_\varepsilon-L/m)/\sqrt L\ \Longrightarrow\ Z.
 
 The convergence is mixing with respect to $`\mathcal F_\infty`$. For every bounded $`\mathcal F_\infty`$-measurable $`W`$ and bounded continuous $`\psi`$, $`\mathbb E[W\psi(T_\varepsilon)]\to\mathbb EW\,\mathbb E\psi(Z)`$. In particular $`(T_\varepsilon,\xi)`$ and $`(T_\varepsilon,X_{N_\varepsilon})`$ converge to the product of the Gaussian and harmonic measures. For $`2\le d\le4`$ we also have $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ and $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$.
 
+For every fixed interior start in a bounded $`C^1`$ domain of dimension five, $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ and $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$. [Five-dimensional moment proof](wos-d5-moments.md)
+
 **3.** In every dimension the same conclusion holds if the inward unit normal has a uniform nondecreasing modulus $`\vartheta`$ satisfying
 
 ```math
@@ -263,4 +265,6 @@ Here is the construction behind part 4, with its complete proof in the linked ma
 
 If the height $`H`$ lies between $`r_k`$ and $`2r_k`$ in the inner patch, a nearby bump forces $`\delta/H\le1-ca_k`$ throughout the patch. Globally $`\delta/H\le1`$. The exact mean log-height decrement is $`m(\delta/H)`$, where $`m(u)=-\tfrac12\mathbb E\log(1-u^2 U_d^2/4)`$ and $`m(1)-m(u)\ge(1-u^2)/(8d)`$. On paths exiting at the zero set, the total drift deficit by time $`n`$ grows at least as $`c n^{1-\beta}`$ because $`H_n\ge2^{-n}H_0`$. Bounded martingale fluctuations are $`o(n^{1-\beta})`$ almost surely. An exterior-ball estimate on the conditional exit probability into the zero set bounds $`\delta/H`$ away from zero eventually on these paths. Evaluating the height deficit at $`N_\varepsilon`$ gives $`N_\varepsilon-L/m\ge c L^{1-\beta}`$ eventually. [Detailed construction and proof](wos-c1-counterexample.md)
 
-**Scope of the estimates.** The dimension classification concerns weak convergence with flat-model centering and its joint limit with the exit point. Under (1.1), and for every $`C^1`$ domain when $`2\le d\le4`$, the actual variance divided by $`L`$ also converges to $`s^2/m^3`$. For a general $`C^1`$ domain in dimension five, (4.6) controls the accumulated error in probability. Convergence of the actual variance at that endpoint remains unresolved here. The high-dimensional construction is an existence statement within the $`C^1`$ class.
+**Scope of the estimates.** The dimension classification concerns weak convergence with flat-model centering and its joint limit with the exit point. Under (1.1), and for every $`C^1`$ domain when $`2\le d\le4`$, the actual variance divided by $`L`$ also converges to $`s^2/m^3`$. For a general $`C^1`$ domain in dimension five, (4.6) controls the accumulated error in probability. The moment supplement gives the leading mean and actual variance for each fixed interior start. [Five-dimensional moment proof](wos-d5-moments.md)
+
+The high-dimensional construction is an existence statement within the $`C^1`$ class.

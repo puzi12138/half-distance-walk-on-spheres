@@ -29,6 +29,8 @@ T_\varepsilon=(N_\varepsilon-L/m)/\sqrt L\ \Longrightarrow\ Z.
 
 收敛相对于 $`\mathcal F_\infty`$ 具有混合性。具体地，对每个有界 $`\mathcal F_\infty`$-可测随机变量 $`W`$ 及有界连续函数 $`\psi`$，均有 $`\mathbb E[W\psi(T_\varepsilon)]\to\mathbb EW\,\mathbb E\psi(Z)`$。因此，$`(T_\varepsilon,\xi)`$ 和 $`(T_\varepsilon,X_{N_\varepsilon})`$ 的极限都是高斯分布与调和测度的乘积。在 $`2\le d\le4`$ 时还有 $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$、$`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。
 
+在任意五维有界 $`C^1`$ 区域中，对每个固定内部起点，$`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$，$`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。[五维矩的证明](wos-d5-moments.zh-CN.md)
+
 **3.** 在任意维数，如果内单位法向量有非减的一致连续模 $`\vartheta`$，满足
 
 ```math
@@ -293,4 +295,6 @@ C\lambda_k^{-1-a/2}(w/h)^{7/4-p/2}.
 
 在内部图形片，若高度 $`H`$ 在 $`r_k`$ 与 $`2r_k`$ 之间，附近凸起使 $`\delta/H\le1-ca_k`$ 在整片成立。全区域内有 $`\delta/H\le1`$。对数高度下降量的精确条件均值为 $`m(\delta/H)`$，其中 $`m(u)=-\tfrac12\mathbb E\log(1-u^2U_d^2/4)`$ 且 $`m(1)-m(u)\ge(1-u^2)/(8d)`$。对靠岸于零点集的路径，因 $`H_n\ge2^{-n}H_0`$，截至第 $`n`$ 步的漂移亏损至少为 $`c n^{1-\beta}`$。有界增量鞅的波动几乎必然为 $`o(n^{1-\beta})`$。由外部球估计控制命中零点集的条件概率，可知沿这些路径 $`\delta/H`$ 最终有正下界。在 $`N_\varepsilon`$ 处代入高度亏损，得对所有充分小的 $`\varepsilon`$ 成立 $`N_\varepsilon-L/m\ge cL^{1-\beta}`$。[反例的完整证明](wos-c1-counterexample.zh-CN.md)
 
-**结论范围。** 维数分类针对平面模型中心化后步数的分布极限及其与靠岸点的联合极限。在条件 (1.1) 下，以及在 $`2\le d\le4`$ 的所有有界 $`C^1`$ 区域上，实际步数方差除以 $`L`$ 也收敛到 $`s^2/m^3`$。对一般五维 $`C^1`$ 区域，(4.6) 给出累计误差的依概率控制，实际方差的相应渐近式在本文中尚未解决。高维反例给出的是 $`C^1`$ 区域类中的存在性。
+**结论范围。** 维数分类针对平面模型中心化后步数的分布极限及其与靠岸点的联合极限。在条件 (1.1) 下，以及在 $`2\le d\le4`$ 的所有有界 $`C^1`$ 区域上，实际步数方差除以 $`L`$ 也收敛到 $`s^2/m^3`$。对一般五维 $`C^1`$ 区域，(4.6) 给出累计误差的依概率控制。矩补篇对每个固定内部起点给出步数均值和实际方差的渐近主项。[五维矩的证明](wos-d5-moments.zh-CN.md)
+
+高维反例给出的是 $`C^1`$ 区域类中的存在性。
