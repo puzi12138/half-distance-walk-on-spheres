@@ -6,7 +6,7 @@ This supplement proves a four-step transition density bound, its transfer to bot
 
 ## 1. Four-step smoothing
 
-**Lemma 1.** Suppose $`d\ge3`$. Let $`r:\mathbb R^d\to[at,bt]`$ be $`1/2`$-Lipschitz, where $`0\lt a\lt b`$ and $`t>0`$. Let $`K`$ be the one-step kernel of $`x\mapsto x+r(x)U`$, where $`U`$ is uniform on the unit sphere and the directions at different steps are independent. In the sense of domination of Borel measures,
+**Lemma 1.** Suppose $`d\ge3`$. Let $`r:\mathbb R^d\to[at,bt]`$ be $`1/2`$-Lipschitz, where $`0\lt a\lt b`$ and $`t\gt 0`$. Let $`K`$ be the one-step kernel of $`x\mapsto x+r(x)U`$, where $`U`$ is uniform on the unit sphere and the directions at different steps are independent. In the sense of domination of Borel measures,
 ```math
 K^4(x,dz)\le C(d,a,b)t^{-d}\,dz,\qquad
 \int_{\mathbb R^d} K(x,dz)\,dx\le2\,dz .
@@ -21,14 +21,14 @@ K_\eta(x,z)=\frac{\lambda_\eta(|z-x|-r(x))}{\sigma_{d-1}|z-x|^{d-1}},
 ```
 where $`\sigma_{d-1}`$ is the area of the unit sphere. On a ray $`x=z+\rho\theta`$, the map $`\rho\mapsto\rho-r(z+\rho\theta)`$ is increasing with lower slope $`1/2`$ in difference quotients. Polar coordinates therefore give $`\int K_\eta(x,z)\,dx\le2`$. Both $`\mu_x(du)=K_\eta(x,u)\,du`$ and $`\nu_z(du)=K_\eta(u,z)\,du`$ give every ball of radius $`s`$ mass at most $`Cs^{d-1}`$. For small $`s`$, radially project the part of the ball in the supporting annulus onto the unit sphere. Its angular diameter is $`O(s)`$ since the radius is at least $`a-\eta`$. The radial integrals on each direction are at most $`1`$ and $`2`$, respectively, and the total mass bound handles large $`s`$. In particular the energies of these measures for the kernel $`|u-v|^{-1}`$ are bounded uniformly in $`\eta`$. For each fixed $`u`$ the contribution of $`2^{-j-1}\lt |u-v|\le2^{-j}`$ to the potential is at most $`C2^{-(d-2)j}`$. The measures are absolutely continuous, so the diagonal contributes zero.
 
-For the forward overlap, let $`\ell=|x-x'|>0`$. Center cylindrical coordinates on the axis through $`x,x'`$. If $`s`$ is the axial coordinate, $`\rho`$ the transverse radius, and $`u,v`$ the distances to the two centers, the absolute Jacobian of $`(s,\rho)\mapsto(u,v)`$ is $`\ell\rho/(uv)`$. The change of variables is one-to-one off the axis, with image given by the strict triangle inequalities. The factor $`\rho^{d-3}`$ left in the volume element is bounded on the annuli for $`d\ge3`$. The two radial densities each integrate to one, so
+For the forward overlap, let $`\ell=|x-x'|\gt 0`$. Center cylindrical coordinates on the axis through $`x,x'`$. If $`s`$ is the axial coordinate, $`\rho`$ the transverse radius, and $`u,v`$ the distances to the two centers, the absolute Jacobian of $`(s,\rho)\mapsto(u,v)`$ is $`\ell\rho/(uv)`$. The change of variables is one-to-one off the axis, with image given by the strict triangle inequalities. The factor $`\rho^{d-3}`$ left in the volume element is bounded on the annuli for $`d\ge3`$. The two radial densities each integrate to one, so
 ```math
 \int K_\eta(x,z)K_\eta(x',z)\,dz\le C/\ell .
 \tag{3}
 ```
 
-For the backward overlap, fix a spherical cap $`Q`$ of Euclidean diameter at most $`a/(100b)`$, and restrict $`K_\eta`$ to directions in $`Q`$, writing $`K_{\eta,Q}`$. Let $`\ell=|y-z|>0`$. If $`\ell\le100\eta`$, the pointwise bound $`C/\eta`$ and the backward mass bound give overlap at most $`C/\ell`$. If $`\ell>100\eta`$ and both factors are nonzero, put $`A=|x-y|`$, $`B=|x-z|`$, and $`D=A-B`$. Then $`|D|\le2\eta`$ and
-$`\ell\le 2\eta+(b+\eta)\operatorname{diam}Q`$, so $`\ell\le a/20`$. Write $`x=(y+z)/2+sE+\rho\theta`$ with $`E=(z-y)/\ell`$ and $`\theta\in S^{d-2}\subset E^\perp`$. Here $`A=\sqrt{(s+\ell/2)^2+\rho^2}`$ and $`B=\sqrt{(s-\ell/2)^2+\rho^2}`$. For $`\rho>0`$ the equation $`A-B=D`$ is invertible in $`s`$, with
+For the backward overlap, fix a spherical cap $`Q`$ of Euclidean diameter at most $`a/(100b)`$, and restrict $`K_\eta`$ to directions in $`Q`$, writing $`K_{\eta,Q}`$. Let $`\ell=|y-z|\gt 0`$. If $`\ell\le100\eta`$, the pointwise bound $`C/\eta`$ and the backward mass bound give overlap at most $`C/\ell`$. If $`\ell\gt 100\eta`$ and both factors are nonzero, put $`A=|x-y|`$, $`B=|x-z|`$, and $`D=A-B`$. Then $`|D|\le2\eta`$ and
+$`\ell\le 2\eta+(b+\eta)\mathrm{diam}Q`$, so $`\ell\le a/20`$. Write $`x=(y+z)/2+sE+\rho\theta`$ with $`E=(z-y)/\ell`$ and $`\theta\in S^{d-2}\subset E^\perp`$. Here $`A=\sqrt{(s+\ell/2)^2+\rho^2}`$ and $`B=\sqrt{(s-\ell/2)^2+\rho^2}`$. For $`\rho\gt 0`$ the equation $`A-B=D`$ is invertible in $`s`$, with
 ```math
 s(\rho,D)=D\sqrt{\tfrac14+\frac{\rho^2}{\ell^2-D^2}},\qquad
 |\partial_\rho s|\le \frac{|D|}{\sqrt{\ell^2-D^2}} .
@@ -51,7 +51,7 @@ By (3) and the energy bound on $`\mu_x`$, the forward two-step density $`K_\eta^
 
 ## 2. Depth decay and boundary shadows
 
-Let $`D\subset\mathbb R^d`$ be a bounded $`C^1`$ domain and let $`\delta(x)=\operatorname{dist}(x,\partial D)`$. The half-distance walk has kernel $`P`$ defined by $`X_{n+1}=X_n+\delta(X_n)U_{n+1}/2`$, filtration $`\mathcal F_n=\sigma(U_1,\ldots,U_n)`$, and $`\delta_n=\delta(X_n)`$. The distance is $`1`$-Lipschitz and $`\delta_{n+1}/\delta_n\in[1/2,3/2]`$. For some $`0\lt \alpha\lt 1`$, $`0\lt q\lt 1`$ and $`C\lt \infty`$, uniformly over interior starts,
+Let $`D\subset\mathbb R^d`$ be a bounded $`C^1`$ domain and let $`\delta(x)=\mathrm{dist}(x,\partial D)`$. The half-distance walk has kernel $`P`$ defined by $`X_{n+1}=X_n+\delta(X_n)U_{n+1}/2`$, filtration $`\mathcal F_n=\sigma(U_1,\ldots,U_n)`$, and $`\delta_n=\delta(X_n)`$. The distance is $`1`$-Lipschitz and $`\delta_{n+1}/\delta_n\in[1/2,3/2]`$. For some $`0\lt \alpha\lt 1`$, $`0\lt q\lt 1`$ and $`C\lt \infty`$, uniformly over interior starts,
 ```math
 \mathbb E_x\delta_n^\alpha\le Cq^n\delta(x)^\alpha,\qquad
 \mathbb E_x|\xi-x|^\alpha\le C\delta(x)^\alpha .
@@ -63,7 +63,7 @@ For the first assertion, put $`s=\delta(x)`$ and take a nearest boundary point $
 
 By summing the expected $`\alpha`$-powers of the step lengths, the chain converges almost surely and the limit lies on the boundary. Subadditivity gives the second bound in (6). Realize the directions by Brownian exits from the walk's successive balls. The exit times increase to a time at most the exit time of $`D`$. Continuity and the limiting boundary point force equality, which identifies the law of $`\xi`$.
 
-For fixed $`c,C_1>0`$, (6) gives a uniform bound on $`\mathbb E_x\sum_{j\ge0}1_{\{ch\le\delta_j\le C_1h\}}`$ for starts with $`\delta(x)\le C_1h`$. Indeed, each term is at most $`Cq^j(C_1/c)^\alpha`$. The same bound on subsequent visits holds after a first entrance to any subset of this band by the strong Markov property.
+For fixed $`c,C_1\gt 0`$, (6) gives a uniform bound on $`\mathbb E_x\sum_{j\ge0}1_{\{ch\le\delta_j\le C_1h\}}`$ for starts with $`\delta(x)\le C_1h`$. Indeed, each term is at most $`Cq^j(C_1/c)^\alpha`$. The same bound on subsequent visits holds after a first entrance to any subset of this band by the strong Markov property.
 
 ## 3. Occupation of both endpoints
 
@@ -113,16 +113,16 @@ Multiply (A) and (B) by this $`\mathcal F_{n-4}`$-measurable indicator. At an el
 Let $`D_n=\log(\delta(x_0)/\delta_n)`$ and $`L=\log(\delta(x_0)/\varepsilon)`$, and write $`N_\varepsilon=\inf\{n:D_n\ge L\}`$. For any $`\mathcal F_i`$-measurable unit normals $`\nu_i`$, put
 ```math
 Y_{i+1}=-\log(1+\langle U_{i+1},\nu_i\rangle/2),\quad
-m=\mathbb E Y_1>0,\quad
+m=\mathbb E Y_1\gt 0,\quad
 e_i=D_{i+1}-D_i-Y_{i+1}.
 \tag{9}
 ```
-The $`Y_i`$ are identically distributed and independent of the preceding filtration by rotation invariance. Strict convexity of $`-\log`$ gives $`m>0`$. The distance ratios bound $`|e_i|`$ uniformly. Assume that at this fixed pole,
+The $`Y_i`$ are identically distributed and independent of the preceding filtration by rotation invariance. Strict convexity of $`-\log`$ gives $`m\gt 0`$. The distance ratios bound $`|e_i|`$ uniformly. Assume that at this fixed pole,
 ```math
 \mathbb E_{x_0}\sum_{i\lt n}|e_i|=o(\sqrt n).
 \tag{10}
 ```
-By (6), $`\mathbb P_{x_0}(N_\varepsilon>n)\le C e^{\alpha L}q^n`$. For sufficiently large fixed $`A`$, putting $`n_L=\lceil AL\rceil`$ and summing this bound gives $`\mathbb E_{x_0}[N_\varepsilon1_{\{N_\varepsilon>n_L\}}]=O((1+L)e^{-cL})`$. On $`\{N_\varepsilon\le n_L\}`$ the stopped absolute error sum is bounded by the sum through $`n_L`$, and on the complement it is $`O(N_\varepsilon)`$. Thus $`\mathbb E_{x_0}|\sum_{i\lt N_\varepsilon}e_i|=o(\sqrt L)`$. At the first crossing the overshoot is in $`[0,\log2]`$. The centered sum of the $`Y_i`$ through $`N_\varepsilon`$ has mean zero by optional sampling, since the increments are bounded and $`\mathbb E_{x_0}N_\varepsilon\lt \infty`$. Taking expectations in the crossing identity yields
+By (6), $`\mathbb P_{x_0}(N_\varepsilon\gt n)\le C e^{\alpha L}q^n`$. For sufficiently large fixed $`A`$, putting $`n_L=\lceil AL\rceil`$ and summing this bound gives $`\mathbb E_{x_0}[N_\varepsilon1_{\{N_\varepsilon\gt n_L\}}]=O((1+L)e^{-cL})`$. On $`\{N_\varepsilon\le n_L\}`$ the stopped absolute error sum is bounded by the sum through $`n_L`$, and on the complement it is $`O(N_\varepsilon)`$. Thus $`\mathbb E_{x_0}|\sum_{i\lt N_\varepsilon}e_i|=o(\sqrt L)`$. At the first crossing the overshoot is in $`[0,\log2]`$. The centered sum of the $`Y_i`$ through $`N_\varepsilon`$ has mean zero by optional sampling, since the increments are bounded and $`\mathbb E_{x_0}N_\varepsilon\lt \infty`$. Taking expectations in the crossing identity yields
 ```math
 \mathbb E_{x_0}N_\varepsilon=L/m+o(\sqrt L).
 \tag{11}

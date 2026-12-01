@@ -6,7 +6,7 @@
 
 ## 1. 四步密度估计
 
-**引理 1。** 设 $`d\ge3`$，$`r:\mathbb R^d\to[at,bt]`$ 是 $`1/2`$-Lipschitz 函数，其中 $`0\lt a\lt b`$、$`t>0`$。记 $`K`$ 为 $`x\mapsto x+r(x)U`$ 的一步转移核，其中 $`U`$ 在单位球面上均匀分布，各步方向独立。在 Borel 测度支配的意义下，
+**引理 1。** 设 $`d\ge3`$，$`r:\mathbb R^d\to[at,bt]`$ 是 $`1/2`$-Lipschitz 函数，其中 $`0\lt a\lt b`$、$`t\gt 0`$。记 $`K`$ 为 $`x\mapsto x+r(x)U`$ 的一步转移核，其中 $`U`$ 在单位球面上均匀分布，各步方向独立。在 Borel 测度支配的意义下，
 ```math
 K^4(x,dz)\le C(d,a,b)t^{-d}\,dz,\qquad
 \int_{\mathbb R^d} K(x,dz)\,dx\le2\,dz .
@@ -21,13 +21,13 @@ K_\eta(x,z)=\frac{\lambda_\eta(|z-x|-r(x))}{\sigma_{d-1}|z-x|^{d-1}},
 ```
 其中 $`\sigma_{d-1}`$ 为单位球面的面积。在射线 $`x=z+\rho\theta`$ 上，$`\rho\mapsto\rho-r(z+\rho\theta)`$ 严格递增，差商下界为 $`1/2`$。极坐标变换给出 $`\int K_\eta(x,z)\,dx\le2`$。对 $`\mu_x(du)=K_\eta(x,u)\,du`$ 和 $`\nu_z(du)=K_\eta(u,z)\,du`$，半径 $`s`$ 的任意球的质量至多为 $`Cs^{d-1}`$。当 $`s`$ 足够小时，将该球与支撑环带的交集沿径向投影到单位球面。由于径向距离至少为 $`a-\eta`$，投影的角直径为 $`O(s)`$。每方向上的径向积分分别至多为 $`1`$ 和 $`2`$。较大的 $`s`$ 直接用总质量界。两种测度关于核 $`|u-v|^{-1}`$ 的能量因而对 $`\eta`$ 一致有界。对固定 $`u`$，环带 $`2^{-j-1}\lt |u-v|\le2^{-j}`$ 对势的贡献至多为 $`C2^{-(d-2)j}`$。两种测度均绝对连续，对角线的贡献为零。
 
-先估计正向重叠。令 $`\ell=|x-x'|>0`$，取过 $`x,x'`$ 的轴为柱坐标轴。记 $`s`$ 为轴向坐标、$`\rho`$ 为横向半径、$`u,v`$ 为到两个中心的距离。变换 $`(s,\rho)\mapsto(u,v)`$ 的绝对 Jacobian 为 $`\ell\rho/(uv)`$。去掉轴线后变换一一对应，其像由严格三角不等式给出。体积元中余下的因子 $`\rho^{d-3}`$ 在环带上有界，这里用到 $`d\ge3`$。两个径向密度的积分均为一，故
+先估计正向重叠。令 $`\ell=|x-x'|\gt 0`$，取过 $`x,x'`$ 的轴为柱坐标轴。记 $`s`$ 为轴向坐标、$`\rho`$ 为横向半径、$`u,v`$ 为到两个中心的距离。变换 $`(s,\rho)\mapsto(u,v)`$ 的绝对 Jacobian 为 $`\ell\rho/(uv)`$。去掉轴线后变换一一对应，其像由严格三角不等式给出。体积元中余下的因子 $`\rho^{d-3}`$ 在环带上有界，这里用到 $`d\ge3`$。两个径向密度的积分均为一，故
 ```math
 \int K_\eta(x,z)K_\eta(x',z)\,dz\le C/\ell .
 \tag{3}
 ```
 
-再估计反向重叠。固定欧氏直径至多为 $`a/(100b)`$ 的球帽 $`Q`$，将 $`K_\eta`$ 限制为方向落在 $`Q`$ 的部分，记为 $`K_{\eta,Q}`$。令 $`\ell=|y-z|>0`$。若 $`\ell\le100\eta`$，逐点上界 $`C/\eta`$ 和反向总质量界给出重叠至多为 $`C/\ell`$。若 $`\ell>100\eta`$ 且两因子均非零，记 $`A=|x-y|`$、$`B=|x-z|`$、$`D=A-B`$。此时 $`|D|\le2\eta`$，且 $`\ell\le 2\eta+(b+\eta)\operatorname{diam}Q`$，故 $`\ell\le a/20`$。写成 $`x=(y+z)/2+sE+\rho\theta`$，其中 $`E=(z-y)/\ell`$、$`\theta\in S^{d-2}\subset E^\perp`$。此时 $`A=\sqrt{(s+\ell/2)^2+\rho^2}`$、$`B=\sqrt{(s-\ell/2)^2+\rho^2}`$。对 $`\rho>0`$，方程 $`A-B=D`$ 关于 $`s`$ 可逆，且
+再估计反向重叠。固定欧氏直径至多为 $`a/(100b)`$ 的球帽 $`Q`$，将 $`K_\eta`$ 限制为方向落在 $`Q`$ 的部分，记为 $`K_{\eta,Q}`$。令 $`\ell=|y-z|\gt 0`$。若 $`\ell\le100\eta`$，逐点上界 $`C/\eta`$ 和反向总质量界给出重叠至多为 $`C/\ell`$。若 $`\ell\gt 100\eta`$ 且两因子均非零，记 $`A=|x-y|`$、$`B=|x-z|`$、$`D=A-B`$。此时 $`|D|\le2\eta`$，且 $`\ell\le 2\eta+(b+\eta)\mathrm{diam}Q`$，故 $`\ell\le a/20`$。写成 $`x=(y+z)/2+sE+\rho\theta`$，其中 $`E=(z-y)/\ell`$、$`\theta\in S^{d-2}\subset E^\perp`$。此时 $`A=\sqrt{(s+\ell/2)^2+\rho^2}`$、$`B=\sqrt{(s-\ell/2)^2+\rho^2}`$。对 $`\rho\gt 0`$，方程 $`A-B=D`$ 关于 $`s`$ 可逆，且
 ```math
 s(\rho,D)=D\sqrt{\tfrac14+\frac{\rho^2}{\ell^2-D^2}},\qquad
 |\partial_\rho s|\le \frac{|D|}{\sqrt{\ell^2-D^2}} .
@@ -50,7 +50,7 @@ B_{\eta,Q}(y,z):=\int K_{\eta,Q}(x,y)K_{\eta,Q}(x,z)\,dx
 
 ## 2. 深度衰减与边界影子
 
-设 $`D\subset\mathbb R^d`$ 为有界 $`C^1`$ 域，$`\delta(x)=\operatorname{dist}(x,\partial D)`$。半距离球面游走的转移核记为 $`P`$，递推为 $`X_{n+1}=X_n+\delta(X_n)U_{n+1}/2`$，滤过为 $`\mathcal F_n=\sigma(U_1,\ldots,U_n)`$，记 $`\delta_n=\delta(X_n)`$。距离函数是 $`1`$-Lipschitz，且 $`\delta_{n+1}/\delta_n\in[1/2,3/2]`$。存在 $`0\lt \alpha\lt 1`$、$`0\lt q\lt 1`$ 及 $`C\lt \infty`$，对域内所有起点一致有
+设 $`D\subset\mathbb R^d`$ 为有界 $`C^1`$ 域，$`\delta(x)=\mathrm{dist}(x,\partial D)`$。半距离球面游走的转移核记为 $`P`$，递推为 $`X_{n+1}=X_n+\delta(X_n)U_{n+1}/2`$，滤过为 $`\mathcal F_n=\sigma(U_1,\ldots,U_n)`$，记 $`\delta_n=\delta(X_n)`$。距离函数是 $`1`$-Lipschitz，且 $`\delta_{n+1}/\delta_n\in[1/2,3/2]`$。存在 $`0\lt \alpha\lt 1`$、$`0\lt q\lt 1`$ 及 $`C\lt \infty`$，对域内所有起点一致有
 ```math
 \mathbb E_x\delta_n^\alpha\le Cq^n\delta(x)^\alpha,\qquad
 \mathbb E_x|\xi-x|^\alpha\le C\delta(x)^\alpha .
@@ -62,7 +62,7 @@ B_{\eta,Q}(y,z):=\int K_{\eta,Q}(x,y)K_{\eta,Q}(x,z)\,dx
 
 对各步步长的 $`\alpha`$ 次幂取期望后求和，可知游走几乎必然收敛，且极限在边界上。由次可加性得到 (6) 第二式。用布朗运动依次退出步进所用的球来实现每步方向。退出时刻递增，其极限至多为布朗运动退出 $`D`$ 的时刻。布朗路径连续且极限位于边界，故这两个时刻相等，所得落点分布即为调和测度。
 
-固定 $`c,C_1>0`$。对 $`\delta(x)\le C_1h`$ 的起点，(6) 给出 $`\mathbb E_x\sum_{j\ge0}1_{\{ch\le\delta_j\le C_1h\}}`$ 的一致上界，因为第 $`j`$ 项至多为 $`Cq^j(C_1/c)^\alpha`$。由强马尔可夫性质，首次进入此深度带任一子集后，预期后续访问次数也有同一上界。
+固定 $`c,C_1\gt 0`$。对 $`\delta(x)\le C_1h`$ 的起点，(6) 给出 $`\mathbb E_x\sum_{j\ge0}1_{\{ch\le\delta_j\le C_1h\}}`$ 的一致上界，因为第 $`j`$ 项至多为 $`Cq^j(C_1/c)^\alpha`$。由强马尔可夫性质，首次进入此深度带任一子集后，预期后续访问次数也有同一上界。
 
 ## 3. 一步两端的占据估计
 
@@ -112,16 +112,16 @@ C h^{-4}\omega(\Delta_Q)\int_{CQ}\Psi(s)\,ds .
 令 $`D_n=\log(\delta(x_0)/\delta_n)`$、$`L=\log(\delta(x_0)/\varepsilon)`$，记 $`N_\varepsilon=\inf\{n:D_n\ge L\}`$。对任意 $`\mathcal F_i`$ 可测的单位法向 $`\nu_i`$，设
 ```math
 Y_{i+1}=-\log(1+\langle U_{i+1},\nu_i\rangle/2),\quad
-m=\mathbb E Y_1>0,\quad
+m=\mathbb E Y_1\gt 0,\quad
 e_i=D_{i+1}-D_i-Y_{i+1}.
 \tag{9}
 ```
-由旋转不变性，$`Y_i`$ 同分布且与此前的滤过独立。$`-\log`$ 的严格凸性给出 $`m>0`$。距离比值界给出 $`|e_i|`$ 的一致上界。假定在该固定极点，
+由旋转不变性，$`Y_i`$ 同分布且与此前的滤过独立。$`-\log`$ 的严格凸性给出 $`m\gt 0`$。距离比值界给出 $`|e_i|`$ 的一致上界。假定在该固定极点，
 ```math
 \mathbb E_{x_0}\sum_{i\lt n}|e_i|=o(\sqrt n).
 \tag{10}
 ```
-由 (6)，$`\mathbb P_{x_0}(N_\varepsilon>n)\le C e^{\alpha L}q^n`$。取足够大的固定常数 $`A`$，令 $`n_L=\lceil AL\rceil`$，对该尾界求和得到 $`\mathbb E_{x_0}[N_\varepsilon1_{\{N_\varepsilon>n_L\}}]=O((1+L)e^{-cL})`$。在 $`\{N_\varepsilon\le n_L\}`$ 上，停时前的绝对误差和由截至 $`n_L`$ 的和控制。在补事件上，它是 $`O(N_\varepsilon)`$。因此 $`\mathbb E_{x_0}|\sum_{i\lt N_\varepsilon}e_i|=o(\sqrt L)`$。首次越过阈值的过冲在 $`[0,\log2]`$ 内。由于增量有界且 $`\mathbb E_{x_0}N_\varepsilon\lt \infty`$，可选停止给出截至 $`N_\varepsilon`$ 的 $`Y_i`$ 居中和期望为零。对越过阈值时的恒等式取期望，得到
+由 (6)，$`\mathbb P_{x_0}(N_\varepsilon\gt n)\le C e^{\alpha L}q^n`$。取足够大的固定常数 $`A`$，令 $`n_L=\lceil AL\rceil`$，对该尾界求和得到 $`\mathbb E_{x_0}[N_\varepsilon1_{\{N_\varepsilon\gt n_L\}}]=O((1+L)e^{-cL})`$。在 $`\{N_\varepsilon\le n_L\}`$ 上，停时前的绝对误差和由截至 $`n_L`$ 的和控制。在补事件上，它是 $`O(N_\varepsilon)`$。因此 $`\mathbb E_{x_0}|\sum_{i\lt N_\varepsilon}e_i|=o(\sqrt L)`$。首次越过阈值的过冲在 $`[0,\log2]`$ 内。由于增量有界且 $`\mathbb E_{x_0}N_\varepsilon\lt \infty`$，可选停止给出截至 $`N_\varepsilon`$ 的 $`Y_i`$ 居中和期望为零。对越过阈值时的恒等式取期望，得到
 ```math
 \mathbb E_{x_0}N_\varepsilon=L/m+o(\sqrt L).
 \tag{11}

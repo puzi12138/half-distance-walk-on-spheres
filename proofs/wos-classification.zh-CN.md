@@ -6,7 +6,7 @@
 
 ## 1. 分类定理
 
-固定整数 $`d\ge2`$、边界为 $`C^1`$ 的有界连通开集 $`D\subset\mathbb R^d`$ 以及内部起点 $`X_0=x_0`$。令 $`\delta(x)=\operatorname{dist}(x,\partial D)`$，$`U_i`$ 为 $`S^{d-1}`$ 上独立均匀方向，定义
+固定整数 $`d\ge2`$、边界为 $`C^1`$ 的有界连通开集 $`D\subset\mathbb R^d`$ 以及内部起点 $`X_0=x_0`$。令 $`\delta(x)=\mathrm{dist}(x,\partial D)`$，$`U_i`$ 为 $`S^{d-1}`$ 上独立均匀方向，定义
 
 ```math
 X_{i+1}=X_i+\tfrac12\delta_i U_{i+1},\qquad
@@ -15,7 +15,7 @@ N_\varepsilon=\inf\{i\ge0:\delta_i\le\varepsilon\},\quad
 L=\log(\delta_0/\varepsilon).
 ```
 
-对均匀球面方向 $`U`$，设 $`Y=-\log(1+U_d/2)`$、$`m=\mathbb E Y`$、$`s^2=\operatorname{Var}Y`$。严格 Jensen 不等式给出 $`m>0`$，$`U_d`$ 不是常数，故 $`s^2>0`$。记 $`\mathcal F_n=\sigma(U_1,\dots,U_n)`$、$`\mathcal F_\infty=\sigma(\bigcup_n\mathcal F_n)`$，并令 $`Z\sim\mathcal N(0,s^2/m^3)`$。
+对均匀球面方向 $`U`$，设 $`Y=-\log(1+U_d/2)`$、$`m=\mathbb E Y`$、$`s^2=\mathrm{Var}Y`$。严格 Jensen 不等式给出 $`m\gt 0`$，$`U_d`$ 不是常数，故 $`s^2\gt 0`$。记 $`\mathcal F_n=\sigma(U_1,\dots,U_n)`$、$`\mathcal F_\infty=\sigma(\bigcup_n\mathcal F_n)`$，并令 $`Z\sim\mathcal N(0,s^2/m^3)`$。
 
 **定理。** 当 $`\varepsilon\downarrow0`$ 时有以下结论。
 
@@ -27,7 +27,7 @@ L=\log(\delta_0/\varepsilon).
 T_\varepsilon=(N_\varepsilon-L/m)/\sqrt L\ \Longrightarrow\ Z.
 ```
 
-收敛相对于 $`\mathcal F_\infty`$ 具有混合性。具体地，对每个有界 $`\mathcal F_\infty`$-可测随机变量 $`W`$ 及有界连续函数 $`\psi`$，均有 $`\mathbb E[W\psi(T_\varepsilon)]\to\mathbb EW\,\mathbb E\psi(Z)`$。因此，$`(T_\varepsilon,\xi)`$ 和 $`(T_\varepsilon,X_{N_\varepsilon})`$ 的极限都是高斯分布与调和测度的乘积。在 $`2\le d\le4`$ 时还有 $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$、$`\operatorname{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。
+收敛相对于 $`\mathcal F_\infty`$ 具有混合性。具体地，对每个有界 $`\mathcal F_\infty`$-可测随机变量 $`W`$ 及有界连续函数 $`\psi`$，均有 $`\mathbb E[W\psi(T_\varepsilon)]\to\mathbb EW\,\mathbb E\psi(Z)`$。因此，$`(T_\varepsilon,\xi)`$ 和 $`(T_\varepsilon,X_{N_\varepsilon})`$ 的极限都是高斯分布与调和测度的乘积。在 $`2\le d\le4`$ 时还有 $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$、$`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。
 
 **3.** 在任意维数，如果内单位法向量有非减的一致连续模 $`\vartheta`$，满足
 
@@ -35,7 +35,7 @@ T_\varepsilon=(N_\varepsilon-L/m)/\sqrt L\ \Longrightarrow\ Z.
 \int_{e^{-t}}^1\vartheta(u)\,\frac{du}{u}=o(\sqrt t)\qquad(t\to\infty), \tag{1.1}
 ```
 
-同样的高斯极限与渐近独立性成立。此处仅小距离的变化有影响，可将连续模有界地延拓至一。在 (1.1) 下，$`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ 且 $`\operatorname{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。若满足 Dini 条件 $`\int_0^1\vartheta(u)\,du/u\lt \infty`$，则 $`\mathbb E N_\varepsilon=L/m+O(1)`$，方差余项为 $`O(\sqrt L)`$。所有 $`C^{1,\alpha}`$ 边界（$`0\lt \alpha\le1`$）均满足此条件。
+同样的高斯极限与渐近独立性成立。此处仅小距离的变化有影响，可将连续模有界地延拓至一。在 (1.1) 下，$`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ 且 $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。若满足 Dini 条件 $`\int_0^1\vartheta(u)\,du/u\lt \infty`$，则 $`\mathbb E N_\varepsilon=L/m+O(1)`$，方差余项为 $`O(\sqrt L)`$。所有 $`C^{1,\alpha}`$ 边界（$`0\lt \alpha\le1`$）均满足此条件。
 
 **4.** 当 $`d\ge6`$ 时，对每个 $`2/(d-1)\lt \beta\lt 1/2`$，都存在一个有界 $`C^1`$ 区域，使任意内部起点都有一个正概率事件，在该事件上对所有充分小的 $`\varepsilon`$ 成立 $`N_\varepsilon-L/m\ge cL^{1-\beta}`$。中心化、缩放后的步数分布族不紧。[反例构造及证明](wos-c1-counterexample.zh-CN.md)
 
@@ -55,13 +55,13 @@ Binder 与 Braverman 研究了游走步数的阶如何依赖区域几何。本�
 
 每个最近点都满足这一估计。更一般地，对任意 $`\mathcal F_i`$-可测的单位向量 $`\nu_i`$，$`Y_{i+1}=-\log(1+U_{i+1}\cdot\nu_i/2)`$ 相互独立且同分布于 $`Y`$。旋转不变性保证给定 $`\mathcal F_i`$ 的条件分布固定，迭代取条件期望还说明，从 $`j`$ 以后开始的任意有限段都独立于 $`\mathcal F_j`$。记 $`e_i=-\log(\delta_{i+1}/\delta_i)-Y_{i+1}`$。
 
-固定 $`0\lt a\lt 1`$。由严格凹性，$`\mathbb E(1+U_d/2)^a\lt 1`$，故 (2.1) 给出 $`r_0>0`$、$`\rho\lt 1`$，使得 $`r\le r_0`$ 时 $`\mathbb E_x\delta_1^a\le\rho r^a`$。实际上，存在 $`C\lt \infty`$、$`q_0\lt 1`$，对所有内部起点一致有
+固定 $`0\lt a\lt 1`$。由严格凹性，$`\mathbb E(1+U_d/2)^a\lt 1`$，故 (2.1) 给出 $`r_0\gt 0`$、$`\rho\lt 1`$，使得 $`r\le r_0`$ 时 $`\mathbb E_x\delta_1^a\le\rho r^a`$。实际上，存在 $`C\lt \infty`$、$`q_0\lt 1`$，对所有内部起点一致有
 
 ```math
 \mathbb E_x\delta_n^a\le Cq_0^n\delta(x)^a. \tag{2.2}
 ```
 
-为证此式，设 $`v(x)=\min(1,(\delta(x)/r_0)^a)`$，$`P`$ 为一步转移算子，则 $`Pv\le v`$。在首次进入 $`\{\delta\le r_0/2\}`$ 前，每步的条件均方位移至少为 $`r_0^2/16`$。将有界向量鞅的平方增量恒等式用于此进入时刻与 $`n`$ 的较小者，得到期望进入时间至多 $`16\operatorname{diam}(D)^2/r_0^2`$。因此存在固定的 $`T`$，使任一起点在 $`T`$ 步内进入的概率至少为 $`1/2`$。若起点在 $`\{\delta\le r_0\}`$ 内，则 $`P^T v\le Pv\le\rho v`$。若在其外，则进入后用超调和性，得到 $`P^T v\le1-(1-2^{-a})/2`$。迭代此式，结合 $`v`$ 与 $`\delta^a`$ 一致可比，即得 (2.2)。
+为证此式，设 $`v(x)=\min(1,(\delta(x)/r_0)^a)`$，$`P`$ 为一步转移算子，则 $`Pv\le v`$。在首次进入 $`\{\delta\le r_0/2\}`$ 前，每步的条件均方位移至少为 $`r_0^2/16`$。将有界向量鞅的平方增量恒等式用于此进入时刻与 $`n`$ 的较小者，得到期望进入时间至多 $`16\mathrm{diam}(D)^2/r_0^2`$。因此存在固定的 $`T`$，使任一起点在 $`T`$ 步内进入的概率至少为 $`1/2`$。若起点在 $`\{\delta\le r_0\}`$ 内，则 $`P^T v\le Pv\le\rho v`$。若在其外，则进入后用超调和性，得到 $`P^T v\le1-(1-2^{-a})/2`$。迭代此式，结合 $`v`$ 与 $`\delta^a`$ 一致可比，即得 (2.2)。
 
 所有步长的 $`a`$ 次方之和期望有限，故游走几乎必然收敛到某个边界点 $`\xi`$，而且次可加性给出
 
@@ -73,13 +73,13 @@ Binder 与 Braverman 研究了游走步数的阶如何依赖区域几何。本�
 
 取最近点法向 $`\nu_i`$，由 (2.1) 及对数在 $`[1/2,3/2]`$ 上的 Lipschitz 性有 $`e_i\to0`$ 几乎必然成立。对 $`Y_i`$ 用强大数定律，得 $`\log(\delta_0/\delta_n)/n\to m`$。虽然 $`\delta_i`$ 可以增加，步数的大数定律仍可由此反演。给定 $`0\lt \eta\lt m`$，从某步起对数距离介于 $`(m-\eta)n`$ 和 $`(m+\eta)n`$ 之间。一旦 $`L`$ 超过早期有限步的最大值，首次通过时刻就介于 $`L/(m+\eta)`$ 和 $`\lceil L/(m-\eta)\rceil`$ 之间。
 
-证明定量情形时，取充分小的 $`\lambda>0`$，由 (2.2) 得 $`\mathbb P(\delta_n>e^{-\lambda n})\le C e^{-cn}`$。存在上尾指数衰减的随机指标 $`J`$，使 $`n\ge J`$ 时 $`\delta_n\le e^{-\lambda n}`$，且 (2.1) 适用。于是
+证明定量情形时，取充分小的 $`\lambda\gt 0`$，由 (2.2) 得 $`\mathbb P(\delta_n\gt e^{-\lambda n})\le C e^{-cn}`$。存在上尾指数衰减的随机指标 $`J`$，使 $`n\ge J`$ 时 $`\delta_n\le e^{-\lambda n}`$，且 (2.1) 适用。于是
 
 ```math
 \sum_{i\lt n}|e_i|\le C J+C\sum_{i\lt n}\vartheta(Ce^{-\lambda i}). \tag{2.4}
 ```
 
-由单调性和积分判别，右侧确定性和在 (1.1) 下为 $`o(\sqrt n)`$，在 Dini 条件下有界。另外 $`\mathbb P(N_\varepsilon>n)\le\mathbb P(\delta_n>\varepsilon)\le C\exp(aL-cn)`$，所以对每个 $`v>0`$ 都有 $`\mathbb E N_\varepsilon^v=O((1+L)^v)`$。若 $`N=N_\varepsilon`$，则 (1.1) 下 (2.4) 给出 $`\|\sum_{i\lt N}e_i\|_2=o(\sqrt L)`$，因为对每个 $`\eta>0`$，确定性和都被 $`C_\eta+\eta\sqrt n`$ 控制。Dini 条件下此范数为 $`O(1)`$。
+由单调性和积分判别，右侧确定性和在 (1.1) 下为 $`o(\sqrt n)`$，在 Dini 条件下有界。另外 $`\mathbb P(N_\varepsilon\gt n)\le\mathbb P(\delta_n\gt \varepsilon)\le C\exp(aL-cn)`$，所以对每个 $`v\gt 0`$ 都有 $`\mathbb E N_\varepsilon^v=O((1+L)^v)`$。若 $`N=N_\varepsilon`$，则 (1.1) 下 (2.4) 给出 $`\|\sum_{i\lt N}e_i\|_2=o(\sqrt L)`$，因为对每个 $`\eta\gt 0`$，确定性和都被 $`C_\eta+\eta\sqrt n`$ 控制。Dini 条件下此范数为 $`O(1)`$。
 
 首次通过的过冲量 $`O=\log(\delta_0/\delta_N)-L`$ 属于 $`[0,\log2]`$。记 $`M_n=\sum_{i=1}^n(Y_i-m)`$，则 $`mN-L=O-\sum_{i\lt N}e_i-M_N`$。由于增量有界且 $`\mathbb E N\lt \infty`$，可选停止给出 $`\mathbb E M_N=0`$、$`\mathbb E M_N^2=s^2\mathbb E N`$。先取期望，再取方差并用 Cauchy–Schwarz 控制协方差，即得第 1 节的矩结论。分布收敛的首次通过论证见第 5 节。
 
@@ -95,7 +95,7 @@ Binder 与 Braverman 研究了游走步数的阶如何依赖区域几何。本�
 
 在一个图内将 $`f`$ 延拓为紧支撑 $`C^1`$ 函数，使其与所用图形在较大邻域内一致。选非负、偶对称、光滑且紧支撑的积分为一的核 $`\varphi`$，令 $`f_h=\varphi_h*f`$，其中 $`\varphi_h(x')=h^{-p}\varphi(x'/h)`$。用 $`A_Q`$ 表示 $`f_h`$ 在立方体 $`Q`$ 中心的一阶 Taylor 多项式，用 $`\nu_Q`$ 表示其图形平面朝上的单位法向。对点 $`x`$，令 $`H_Q(x)`$ 为其相对于该平面的有符号垂直距离，$`z_Q(x)`$ 为其正交投影的水平坐标。
 
-两个端点均落在扩大单元 $`W_Q^+`$ 内。该单元位于图的较大内层，深度在 $`[h/2,3h]`$ 内，水平坐标距 $`Q`$ 至多 $`Ch`$。对于 $`x\in W_Q^+`$，令 $`z=z_Q(x)`$。竖直高度 $`x_d-f(x')`$ 介于 $`\delta(x)`$ 与 $`(1+\operatorname{Lip}f)\delta(x)`$ 之间，且 $`|f(x')-A_Q(x')|\le C\operatorname{Lip}(f)h`$，这里用的是图中的局部斜率。因此在充分平缓的图中，$`H_Q(x)>0`$ 且 $`H_Q(x)\asymp h`$。$`z`$ 距 $`Q`$ 至多 $`Ch`$，各最近边界点的水平坐标 $`y`$ 也满足 $`|y-z|\le Ch`$，增大固定常数即可。
+两个端点均落在扩大单元 $`W_Q^+`$ 内。该单元位于图的较大内层，深度在 $`[h/2,3h]`$ 内，水平坐标距 $`Q`$ 至多 $`Ch`$。对于 $`x\in W_Q^+`$，令 $`z=z_Q(x)`$。竖直高度 $`x_d-f(x')`$ 介于 $`\delta(x)`$ 与 $`(1+\mathrm{Lip}f)\delta(x)`$ 之间，且 $`|f(x')-A_Q(x')|\le C\mathrm{Lip}(f)h`$，这里用的是图中的局部斜率。因此在充分平缓的图中，$`H_Q(x)\gt 0`$ 且 $`H_Q(x)\asymp h`$。$`z`$ 距 $`Q`$ 至多 $`Ch`$，各最近边界点的水平坐标 $`y`$ 也满足 $`|y-z|\le Ch`$，增大固定常数即可。
 
 记 $`b(y)=f(y)-A_Q(y)`$。有恒等式
 ```math
@@ -149,7 +149,7 @@ b_{l,P}=\frac{\sup_P|D_l|}{w},\qquad E_l=\sum_P w^p b_{l,P}^2 .
 \sum_{l\ge0}E_l+\sum_{j\ge0}\sum_Q h^pB_{j,Q}^2
 \le C\|\nabla f\|_{L^2(\mathbb R^p)}^2 . \tag{4.3}
 ```
-具体地，取整数 $`s>p/2`$，缩放后的局部 Sobolev 嵌入将 $`w^p b_{l,P}^2`$ 控制在
+具体地，取整数 $`s\gt p/2`$，缩放后的局部 Sobolev 嵌入将 $`w^p b_{l,P}^2`$ 控制在
 $`C\sum_{|\alpha|\le s} w^{2|\alpha|-2}\int_P|\partial^\alpha D_l|^2`$
 之内。$`D_l`$ 的 Fourier 乘子是
 $`\widehat\varphi(w\zeta/2)-\widehat\varphi(w\zeta)`$。
@@ -161,7 +161,7 @@ $`\widehat\varphi(w\zeta/2)-\widehat\varphi(w\zeta)`$。
 
 ### 4.3 边界维数 $`p\lt 4`$
 
-取正权重 $`\lambda_k\asymp2^{-\theta k}`$，使 $`\sum_k\lambda_k=1`$ 且 $`\theta>0`$ 充分小。将 $`\eta_{j,Q}`$ 中的二次项按这些权重分给各尺度，对各项分别取正部与上确界，即得到 $`\eta_{j,Q}`$ 的上界。对 $`l=j+k`$，一个边长为 $`w=2^{-l}`$ 的立方体 $`P`$ 中，第 $`k`$ 项的正部至多为 $`a_P=C2^{-k}b_{l,P}`$，且只有在 $`z_Q(x)`$ 距 $`P`$ 不超过 $`R=Ch\sqrt{a_P/\lambda_k}`$ 时才有贡献。因此它的平方的水平体积积分至多为 $`Ca_P^2(w^p+R^p)`$。使用 $`a_P\le C2^{-k}`$，再使用 $`w=2^{-k}h`$，得到
+取正权重 $`\lambda_k\asymp2^{-\theta k}`$，使 $`\sum_k\lambda_k=1`$ 且 $`\theta\gt 0`$ 充分小。将 $`\eta_{j,Q}`$ 中的二次项按这些权重分给各尺度，对各项分别取正部与上确界，即得到 $`\eta_{j,Q}`$ 的上界。对 $`l=j+k`$，一个边长为 $`w=2^{-l}`$ 的立方体 $`P`$ 中，第 $`k`$ 项的正部至多为 $`a_P=C2^{-k}b_{l,P}`$，且只有在 $`z_Q(x)`$ 距 $`P`$ 不超过 $`R=Ch\sqrt{a_P/\lambda_k}`$ 时才有贡献。因此它的平方的水平体积积分至多为 $`Ca_P^2(w^p+R^p)`$。使用 $`a_P\le C2^{-k}`$，再使用 $`w=2^{-k}h`$，得到
 ```math
 a_P^2(w^p+R^p)
 \le C w^p b_{l,P}^2
@@ -177,16 +177,16 @@ $`E_M`$ 的可数并覆盖几乎所有靠岸点。对每个相应的轨道，充
 ### 4.4 边界维数 $`p=4`$ 的临界估计
 
 
-对第 $`k`$ 项，以 $`|y-z_Q(x)|\le C_0w`$ 和 $`|y-z_Q(x)|>C_0w`$ 为界，分别考虑近处与远处的贡献，其中 $`C_0>0`$ 固定。近处部分可用
-$`\sum_k\max_{P:\operatorname{dist}(z_Q(x),P)\le C_0w}a_P`$
+对第 $`k`$ 项，以 $`|y-z_Q(x)|\le C_0w`$ 和 $`|y-z_Q(x)|\gt C_0w`$ 为界，分别考虑近处与远处的贡献，其中 $`C_0\gt 0`$ 固定。近处部分可用
+$`\sum_k\max_{P:\mathrm{dist}(z_Q(x),P)\le C_0w}a_P`$
 控制。其第 $`k`$ 项的平方对尺度 $`j`$ 正规占据的积分，至多为 $`CM2^{-2k}E_{j+k}`$。带权 Cauchy–Schwarz 与 (4.3) 给出有限的总平方积分，正如粗尺度项。
 
-在远处部分的上确界 $`\eta_{j,Q}^{\mathrm{far}}`$ 中，保留原来的完整二次项，第 $`k`$ 项只在 $`|y-z_Q(x)|>C_0w`$ 时计入。令 $`t_K=C_1 2^{-K}`$，$`C_1`$ 取充分大，使 $`k>K`$ 的项之和一致至多为 $`t_K/4`$，也使整个上确界至多为 $`t_0`$。若 $`\eta_{j,Q}^{\mathrm{far}}(x)>t_K`$，选取使上确界表达式超过 $`t_K`$ 的一个 $`y`$。取权重 $`\gamma_s\asymp2^{-\theta s}`$，满足 $`\sum_{s\ge0}\gamma_s=1`$ 与 $`0\lt \theta\lt 1`$。则对某个 $`0\le k\le K`$ 和含 $`y`$ 的立方体 $`P`$，
+在远处部分的上确界 $`\eta_{j,Q}^{\mathrm{far}}`$ 中，保留原来的完整二次项，第 $`k`$ 项只在 $`|y-z_Q(x)|\gt C_0w`$ 时计入。令 $`t_K=C_1 2^{-K}`$，$`C_1`$ 取充分大，使 $`k\gt K`$ 的项之和一致至多为 $`t_K/4`$，也使整个上确界至多为 $`t_0`$。若 $`\eta_{j,Q}^{\mathrm{far}}(x)\gt t_K`$，选取使上确界表达式超过 $`t_K`$ 的一个 $`y`$。取权重 $`\gamma_s\asymp2^{-\theta s}`$，满足 $`\sum_{s\ge0}\gamma_s=1`$ 与 $`0\lt \theta\lt 1`$。则对某个 $`0\le k\le K`$ 和含 $`y`$ 的立方体 $`P`$，
 ```math
-a_P>\gamma_{K-k}\left(t_K/2+c|y-z_Q(x)|^2/h^2\right),
-\qquad |y-z_Q(x)|>C_0 w .
+a_P\gt \gamma_{K-k}\left(t_K/2+c|y-z_Q(x)|^2/h^2\right),
+\qquad |y-z_Q(x)|\gt C_0 w .
 ```
-否则把反向不等式对 $`k\le K`$ 相加，再加上 $`k>K`$ 的尾部，便与所选 $`y`$ 的性质矛盾。投影 $`z_Q(x)`$ 必须位于 $`P`$ 的 $`R=Ch\sqrt{a_P/\gamma_{K-k}}`$ 邻域内。远处条件保证只有 $`R\ge C_0w`$ 时才可能有贡献。因此当 $`p=4`$，该邻域体积至多为
+否则把反向不等式对 $`k\le K`$ 相加，再加上 $`k\gt K`$ 的尾部，便与所选 $`y`$ 的性质矛盾。投影 $`z_Q(x)`$ 必须位于 $`P`$ 的 $`R=Ch\sqrt{a_P/\gamma_{K-k}}`$ 邻域内。远处条件保证只有 $`R\ge C_0w`$ 时才可能有贡献。因此当 $`p=4`$，该邻域体积至多为
 ```math
 C R^4
 \le C w^4 b_{l,P}^2\,
@@ -215,7 +215,7 @@ C R^4
 
 对尺度 $`h=2^{-j}`$ 的单元 $`Q`$，固定第 4 节的平面 $`A_Q`$。在扩大单元内，第 4.3 节第 $`k`$ 项的上确界可用下列量控制。在边长 $`w=2^{-k}h`$、与 $`CQ`$ 相交且到 $`z_Q(x)`$ 的距离至多为 $`Ch\sqrt{a_P/\lambda_k}`$ 的立方体 $`P`$ 中，取 $`a_P=C2^{-k}b_{j+k,P}`$ 的最大值。把这一表达式延拓到所有 $`x`$，作为单元内的上界。水平投影 $`z_Q(x)`$ 是先到固定平面作正交投影，再作一致有界的坐标变换。若 $`x`$ 均匀分布在半径与 $`h`$ 相当的球面上，则投影落入半径 $`R`$ 的球的概率至多为 $`C\min(1,(R/h)^{p-1/2})`$。取单位半径时，投影密度正比于 $`(1-|z|^2)^{-1/2}`$。对 $`0\lt r\le1/2`$，半径 $`r`$ 的球在投影单位球内深度至少为 $`r`$ 的部分，其概率质量为 $`O(r^p r^{-1/2})`$。在边界部分，其与深度 $`t\lt r`$ 的各球壳相交的面积为 $`O(r^{p-1})`$，对 $`t^{-1/2}`$ 积分即得同样的界。
 
-取 $`\lambda_k\asymp2^{-k/20}`$ 且 $`\sum_k\lambda_k=1`$，对各尺度的上确界用带权 Cauchy–Schwarz，再将最大值的平方用所有候选 $`P`$ 的平方和控制。延拓后的 $`B_{j,Q}+\eta_{j,Q}`$ 上界的期望平方至多为 $`C A_Q^{\mathrm{sq}}`$，其中对某个 $`c>0`$ 有
+取 $`\lambda_k\asymp2^{-k/20}`$ 且 $`\sum_k\lambda_k=1`$，对各尺度的上确界用带权 Cauchy–Schwarz，再将最大值的平方用所有候选 $`P`$ 的平方和控制。延拓后的 $`B_{j,Q}+\eta_{j,Q}`$ 上界的期望平方至多为 $`C A_Q^{\mathrm{sq}}`$，其中对某个 $`c\gt 0`$ 有
 
 ```math
 A_Q^{\mathrm{sq}}
@@ -237,7 +237,7 @@ C\lambda_k^{-1-a/2}(w/h)^{7/4-p/2}.
 
 以 $`(c_Q,f(c_Q))`$ 为中心，取半径 $`Ch`$ 的边界截片 $`\Delta_Q`$，其中 $`C`$ 充分大。分配至 $`Q`$ 的位置及其可能的前一步位置，距该中心均为 $`O(h)`$，深度也与 $`h`$ 相当。这由步长及相邻深度比的界得到。对两类位置的任一个区域，由 (2.3)，首次访问时以后靠岸于 $`\Delta_Q`$ 的条件概率至少为 $`1/2`$。第 3 节的深度带访问估计对全部访问适用，给出首次访问后访问次数的统一期望界。因此任一类区域的总访问次数的期望至多为 $`C\omega(\Delta_Q)`$。
 
-在每个坐标图内，$`\sum_Q A_Q^{\mathrm{sq}}\omega(\Delta_Q)\lt \infty`$。证明时，将各 $`Q`$ 扩大成同一尺度上有界多个相邻网格立方体的并，以包含 $`\Delta_Q`$ 的水平投影。将 $`A_Q^{\mathrm{sq}}`$ 分配给这些立方体。所得系数仍满足 Carleson 估计，常数至多增大一个固定倍数，因为向固定检验立方体内分配系数的原立方体都在其固定扩大内，且分配的重数有统一上界。在每个根立方体内，非负和 $`B=\sum_R A_R^{\mathrm{enl}}1_R`$ 属于所有有限指数的 $`L^q`$。整数 $`q`$ 时，先对有限和展开 $`B^q`$，将相交的立方体按包含关系排序，对内层求和逐次用 Carleson 估计，即得 $`\int B^q\le q!C^q|\mathrm{根立方体}|`$。有限个根立方体覆盖图中所用尺度。图形面积元有界，且由 Dahlberg 定理，从固定起点出发的 Poisson 核属于某个 $`L^r(\partial D,d\sigma)`$，其中 $`r>1`$。用 Hölder 不等式即得所需的加权和有限。[Dahlberg，*Estimates of harmonic measure*](https://doi.org/10.1007/BF00280445)
+在每个坐标图内，$`\sum_Q A_Q^{\mathrm{sq}}\omega(\Delta_Q)\lt \infty`$。证明时，将各 $`Q`$ 扩大成同一尺度上有界多个相邻网格立方体的并，以包含 $`\Delta_Q`$ 的水平投影。将 $`A_Q^{\mathrm{sq}}`$ 分配给这些立方体。所得系数仍满足 Carleson 估计，常数至多增大一个固定倍数，因为向固定检验立方体内分配系数的原立方体都在其固定扩大内，且分配的重数有统一上界。在每个根立方体内，非负和 $`B=\sum_R A_R^{\mathrm{enl}}1_R`$ 属于所有有限指数的 $`L^q`$。整数 $`q`$ 时，先对有限和展开 $`B^q`$，将相交的立方体按包含关系排序，对内层求和逐次用 Carleson 估计，即得 $`\int B^q\le q!C^q|\mathrm{根立方体}|`$。有限个根立方体覆盖图中所用尺度。图形面积元有界，且由 Dahlberg 定理，从固定起点出发的 Poisson 核属于某个 $`L^r(\partial D,d\sigma)`$，其中 $`r\gt 1`$。用 Hölder 不等式即得所需的加权和有限。[Dahlberg，*Estimates of harmonic measure*](https://doi.org/10.1007/BF00280445)
 
 对 (4.2) 中的 $`X_{i+1}`$ 项，给定分配至 $`Q`$ 的 $`X_i`$，使用球面投影界。对 $`i\ge1`$ 时的 $`X_i`$ 项，先固定 $`Q`$，再给定 $`\mathcal F_{i-1}`$。如果 $`X_i`$ 分配至 $`Q`$，则 $`X_{i-1}`$ 必在刚才估计过的前一步区域内。使用延拓后的上界即可去掉分配至 $`Q`$ 的限制，再用同一球面投影界。对 $`i,Q`$ 求和，得到 $`C\sum_Q A_Q^{\mathrm{sq}}\omega(\Delta_Q)`$ 控制。第零步的误差有界，图外各步的误差也一致有界，且由 (2.2) 图外访问次数期望有限。故 $`\mathbb E\sum_i e_i^2\lt \infty`$。
 
@@ -248,7 +248,7 @@ C\lambda_k^{-1-a/2}(w/h)^{7/4-p/2}.
 \le C J+\sqrt n\left(\mathbb E\sum_{i\ge J}e_i^2\right)^{1/2}.
 ```
 
-先令 $`n\to\infty`$，再令 $`J\to\infty`$，可知此 $`L^2`$ 范数为 $`o(\sqrt n)`$。取 $`n=\lceil A L\rceil`$，其中固定的 $`A`$ 充分大。第 2 节的尾界给出 $`\mathbb E[N_\varepsilon^2 1_{\{N_\varepsilon>n\}}]=o(L)`$。在此事件上使用 $`|\sum_{i\lt N_\varepsilon}e_i|\le C N_\varepsilon`$，在补事件上使用前 $`n`$ 步误差绝对值之和。故停止误差为 $`o_{L^2}(\sqrt L)`$。第 2 节的过冲恒等式及停止鞅计算给出 $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ 以及 $`\operatorname{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。
+先令 $`n\to\infty`$，再令 $`J\to\infty`$，可知此 $`L^2`$ 范数为 $`o(\sqrt n)`$。取 $`n=\lceil A L\rceil`$，其中固定的 $`A`$ 充分大。第 2 节的尾界给出 $`\mathbb E[N_\varepsilon^2 1_{\{N_\varepsilon\gt n\}}]=o(L)`$。在此事件上使用 $`|\sum_{i\lt N_\varepsilon}e_i|\le C N_\varepsilon`$，在补事件上使用前 $`n`$ 步误差绝对值之和。故停止误差为 $`o_{L^2}(\sqrt L)`$。第 2 节的过冲恒等式及停止鞅计算给出 $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ 以及 $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。
 
 ## 5. 临界维数的首次通过与渐近独立性
 
@@ -281,15 +281,15 @@ C\lambda_k^{-1-a/2}(w/h)^{7/4-p/2}.
 
 ### 5.1 确定末时刻的首次到达判据
 
-对 $`u>0`$，有 $`D_j-D_n=\log(\delta_n/\delta_j)`$。由条件 Markov 不等式和 (2.2)，给定 $`\mathcal F_j`$ 时，$`D_j-D_n>u`$ 的概率至多为 $`Ce^{-au}q_0^{n-j}`$。对 $`j\lt n`$ 求和得到
+对 $`u\gt 0`$，有 $`D_j-D_n=\log(\delta_n/\delta_j)`$。由条件 Markov 不等式和 (2.2)，给定 $`\mathcal F_j`$ 时，$`D_j-D_n\gt u`$ 的概率至多为 $`Ce^{-au}q_0^{n-j}`$。对 $`j\lt n`$ 求和得到
 ```math
-\sup_n\mathbb P\{\max_{j\le n}D_j-D_n>u\}\le C'e^{-au}.
+\sup_n\mathbb P\{\max_{j\le n}D_j-D_n\gt u\}\le C'e^{-au}.
 ```
 因此对每个固定的 $`t`$，只要末时刻的带符号误差满足 $`D_{n_L}-S_{n_L}=o_{\mathbb P}(\sqrt L)`$，上述首次到达及混合收敛证明即适用。
 
 ## 6. 六维开始出现的延迟
 
-第 1 节第 4 项的构造如下，详细推导见所附反例证明。令水平维数 $`p=d-1>4`$，取 $`2/p\lt \beta\lt 1/2`$。在二进高度 $`r_k=2^{-k}`$，于间距 $`c\sqrt{a_k}\,r_k`$ 的网格点设置高 $`a_kr_k`$、宽 $`a_k r_k k^\gamma`$ 的光滑凸起，其中 $`a_k=k^{-\beta}`$。取 $`\gamma>0`$ 使 $`p(\beta/2-\gamma)>1`$。各尺度的占地体积分数被 $`k^{-p(\beta/2-\gamma)}`$ 的常数倍控制，故可求和。取满足 $`v>1`$、$`v\gamma>1`$ 的 $`\ell^v`$ 范数合并各尺度图形，所得边界为 $`C^1`$ 且保留每个峰顶。在上半空间内一个有界光滑区域的平底置入该图形。用半空间 Poisson 核估计命中覆盖凸起的小球的概率，可知零高度点集仍有正调和测度。
+第 1 节第 4 项的构造如下，详细推导见所附反例证明。令水平维数 $`p=d-1\gt 4`$，取 $`2/p\lt \beta\lt 1/2`$。在二进高度 $`r_k=2^{-k}`$，于间距 $`c\sqrt{a_k}\,r_k`$ 的网格点设置高 $`a_kr_k`$、宽 $`a_k r_k k^\gamma`$ 的光滑凸起，其中 $`a_k=k^{-\beta}`$。取 $`\gamma\gt 0`$ 使 $`p(\beta/2-\gamma)\gt 1`$。各尺度的占地体积分数被 $`k^{-p(\beta/2-\gamma)}`$ 的常数倍控制，故可求和。取满足 $`v\gt 1`$、$`v\gamma\gt 1`$ 的 $`\ell^v`$ 范数合并各尺度图形，所得边界为 $`C^1`$ 且保留每个峰顶。在上半空间内一个有界光滑区域的平底置入该图形。用半空间 Poisson 核估计命中覆盖凸起的小球的概率，可知零高度点集仍有正调和测度。
 
 在内部图形片，若高度 $`H`$ 在 $`r_k`$ 与 $`2r_k`$ 之间，附近凸起使 $`\delta/H\le1-ca_k`$ 在整片成立。全区域内有 $`\delta/H\le1`$。对数高度下降量的精确条件均值为 $`m(\delta/H)`$，其中 $`m(u)=-\tfrac12\mathbb E\log(1-u^2U_d^2/4)`$ 且 $`m(1)-m(u)\ge(1-u^2)/(8d)`$。对靠岸于零点集的路径，因 $`H_n\ge2^{-n}H_0`$，截至第 $`n`$ 步的漂移亏损至少为 $`c n^{1-\beta}`$。有界增量鞅的波动几乎必然为 $`o(n^{1-\beta})`$。由外部球估计控制命中零点集的条件概率，可知沿这些路径 $`\delta/H`$ 最终有正下界。在 $`N_\varepsilon`$ 处代入高度亏损，得对所有充分小的 $`\varepsilon`$ 成立 $`N_\varepsilon-L/m\ge cL^{1-\beta}`$。[反例的完整证明](wos-c1-counterexample.zh-CN.md)
 
