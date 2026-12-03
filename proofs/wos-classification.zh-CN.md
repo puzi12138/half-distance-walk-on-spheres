@@ -33,8 +33,10 @@ T_\varepsilon=(N_\varepsilon-L/m)/\sqrt L\ \Longrightarrow\ Z.
 
 **3.** 在任意维数，如果内单位法向量有非减的一致连续模 $`\vartheta`$，满足
 
+**(1.1)**
+
 ```math
-\int_{e^{-t}}^1\vartheta(u)\,\frac{du}{u}=o(\sqrt t)\qquad(t\to\infty), \tag{1.1}
+\int_{e^{-t}}^1\vartheta(u)\,\frac{du}{u}=o(\sqrt t)\qquad(t\to\infty),
 ```
 
 同样的高斯极限与渐近独立性成立。此处仅小距离的变化有影响，可将连续模有界地延拓至一。在 (1.1) 下，$`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ 且 $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$。若满足 Dini 条件 $`\int_0^1\vartheta(u)\,du/u\lt \infty`$，则 $`\mathbb E N_\varepsilon=L/m+O(1)`$，方差余项为 $`O(\sqrt L)`$。所有 $`C^{1,\alpha}`$ 边界（$`0\lt \alpha\le1`$）均满足此条件。
@@ -51,24 +53,30 @@ Binder 与 Braverman 研究了游走步数的阶如何依赖区域几何。本�
 
 记 $`r=\delta(x)`$、$`y=x+ru/2`$。在 $`b`$ 取以 $`\nu_b`$ 为竖轴的切平面坐标。边界紧，故有限个图形邻域可给出统一的较小坐标半径。在距 $`b`$ 为 $`Cr`$ 的范围内，沿图形基面从 $`b`$ 积分梯度，得到边界偏离切平面的高度至多 $`Cr\vartheta(Cr)`$。$`y`$ 的任意最近边界点距 $`b`$ 至多 $`3r`$。取切平面投影正上方的图形点，可得距离上界，和任一最近点比较则得下界。$`y`$ 到切平面的带符号高度为 $`r(1+u\cdot\nu_b/2)\ge r/2`$。因此对充分小的 $`r`$ 及一切 $`u`$ 一致有
 
+**(2.1)**
+
 ```math
-\left|\delta(y)/r-(1+u\cdot\nu_b/2)\right|\le C\vartheta(Cr). \tag{2.1}
+\left|\delta(y)/r-(1+u\cdot\nu_b/2)\right|\le C\vartheta(Cr).
 ```
 
 每个最近点都满足这一估计。更一般地，对任意 $`\mathcal F_i`$-可测的单位向量 $`\nu_i`$，$`Y_{i+1}=-\log(1+U_{i+1}\cdot\nu_i/2)`$ 相互独立且同分布于 $`Y`$。旋转不变性保证给定 $`\mathcal F_i`$ 的条件分布固定，迭代取条件期望还说明，从 $`j`$ 以后开始的任意有限段都独立于 $`\mathcal F_j`$。记 $`e_i=-\log(\delta_{i+1}/\delta_i)-Y_{i+1}`$。
 
 固定 $`0\lt a\lt 1`$。由严格凹性，$`\mathbb E(1+U_d/2)^a\lt 1`$，故 (2.1) 给出 $`r_0\gt 0`$、$`\rho\lt 1`$，使得 $`r\le r_0`$ 时 $`\mathbb E_x\delta_1^a\le\rho r^a`$。实际上，存在 $`C\lt \infty`$、$`q_0\lt 1`$，对所有内部起点一致有
 
+**(2.2)**
+
 ```math
-\mathbb E_x\delta_n^a\le Cq_0^n\delta(x)^a. \tag{2.2}
+\mathbb E_x\delta_n^a\le Cq_0^n\delta(x)^a.
 ```
 
 为证此式，设 $`v(x)=\min(1,(\delta(x)/r_0)^a)`$，$`P`$ 为一步转移算子，则 $`Pv\le v`$。在首次进入 $`\{\delta\le r_0/2\}`$ 前，每步的条件均方位移至少为 $`r_0^2/16`$。将有界向量鞅的平方增量恒等式用于此进入时刻与 $`n`$ 的较小者，得到期望进入时间至多 $`16\mathrm{diam}(D)^2/r_0^2`$。因此存在固定的 $`T`$，使任一起点在 $`T`$ 步内进入的概率至少为 $`1/2`$。若起点在 $`\{\delta\le r_0\}`$ 内，则 $`P^T v\le Pv\le\rho v`$。若在其外，则进入后用超调和性，得到 $`P^T v\le1-(1-2^{-a})/2`$。迭代此式，结合 $`v`$ 与 $`\delta^a`$ 一致可比，即得 (2.2)。
 
 所有步长的 $`a`$ 次方之和期望有限，故游走几乎必然收敛到某个边界点 $`\xi`$，而且次可加性给出
 
+**(2.3)**
+
 ```math
-\mathbb E_x|\xi-x|^a\le C\delta(x)^a. \tag{2.3}
+\mathbb E_x|\xi-x|^a\le C\delta(x)^a.
 ```
 
 把布朗运动在相继的半径为 $`\delta_i/2`$ 的球面上停下，就得到该游走。各停时递增且以区域的几乎必然有限的退出时刻为上界。由路径连续性及 $`\xi\in\partial D`$，停时的极限恰为退出时刻。这证明了调和测度的结论。又因 $`N_\varepsilon\ge L/\log2`$，有 $`X_{N_\varepsilon}\to\xi`$ 几乎必然成立。
@@ -77,8 +85,10 @@ Binder 与 Braverman 研究了游走步数的阶如何依赖区域几何。本�
 
 证明定量情形时，取充分小的 $`\lambda\gt 0`$，由 (2.2) 得 $`\mathbb P(\delta_n\gt e^{-\lambda n})\le C e^{-cn}`$。存在上尾指数衰减的随机指标 $`J`$，使 $`n\ge J`$ 时 $`\delta_n\le e^{-\lambda n}`$，且 (2.1) 适用。于是
 
+**(2.4)**
+
 ```math
-\sum_{i\lt n}|e_i|\le C J+C\sum_{i\lt n}\vartheta(Ce^{-\lambda i}). \tag{2.4}
+\sum_{i\lt n}|e_i|\le C J+C\sum_{i\lt n}\vartheta(Ce^{-\lambda i}).
 ```
 
 由单调性和积分判别，右侧确定性和在 (1.1) 下为 $`o(\sqrt n)`$，在 Dini 条件下有界。另外 $`\mathbb P(N_\varepsilon\gt n)\le\mathbb P(\delta_n\gt \varepsilon)\le C\exp(aL-cn)`$，所以对每个 $`v\gt 0`$ 都有 $`\mathbb E N_\varepsilon^v=O((1+L)^v)`$。若 $`N=N_\varepsilon`$，则 (1.1) 下 (2.4) 给出 $`\|\sum_{i\lt N}e_i\|_2=o(\sqrt L)`$，因为对每个 $`\eta\gt 0`$，确定性和都被 $`C_\eta+\eta\sqrt n`$ 控制。Dini 条件下此范数为 $`O(1)`$。
@@ -124,9 +134,12 @@ B_{j,Q}=h\sup_{y\in CQ}|D^2f_h(y)|,\qquad
       -c\frac{|y-z_Q(x)|^2}{h^2}\right)_+ ,
 ```
 其中 $`CQ`$ 是包含所需水平邻域的固定倍数扩大立方体。由 Taylor 公式，
+
+**(4.1)**
+
 ```math
 \frac{|\delta(x)-H_Q(x)|}{h}
-\le C\big(B_{j,Q}+\eta_{j,Q}(x)\big). \tag{4.1}
+\le C\big(B_{j,Q}+\eta_{j,Q}(x)\big).
 ```
 取 $`\nu_i=\nu_Q`$，令 $`Y_{i+1}=-\log(1+U_{i+1}\cdot\nu_i/2)`$，并记 $`e_i=-\log(\delta(X_{i+1})/\delta(X_i))-Y_{i+1}`$。利用同一平面上的仿射恒等式
 ```math
@@ -134,10 +147,12 @@ H_Q(X_{i+1})-H_Q(X_i)
 =\tfrac12\delta(X_i)U_{i+1}\cdot\nu_i
 ```
 与 $`\log`$ 在 $`[1/2,3/2]`$ 上的 Lipschitz 界，得到
+
+**(4.2)**
+
 ```math
 |e_i|
 \le C\big(B_{j,Q}+\eta_{j,Q}(X_i)+\eta_{j,Q}(X_{i+1})\big).
-\tag{4.2}
 ```
 
 ### 4.1 各尺度的平方能量
@@ -147,9 +162,12 @@ H_Q(X_{i+1})-H_Q(X_i)
 b_{l,P}=\frac{\sup_P|D_l|}{w},\qquad E_l=\sum_P w^p b_{l,P}^2 .
 ```
 由 $`f`$ 的 Lipschitz 性，所有 $`b_{l,P}`$ 一致有界。在每个图内有如下全局平方估计
+
+**(4.3)**
+
 ```math
 \sum_{l\ge0}E_l+\sum_{j\ge0}\sum_Q h^pB_{j,Q}^2
-\le C\|\nabla f\|_{L^2(\mathbb R^p)}^2 . \tag{4.3}
+\le C\|\nabla f\|_{L^2(\mathbb R^p)}^2 .
 ```
 具体地，取整数 $`s\gt p/2`$，缩放后的局部 Sobolev 嵌入将 $`w^p b_{l,P}^2`$ 控制在
 $`C\sum_{|\alpha|\le s} w^{2|\alpha|-2}\int_P|\partial^\alpha D_l|^2`$
@@ -172,8 +190,11 @@ a_P^2(w^p+R^p)
 固定 $`j`$ 时，每个 $`P`$ 至多出现在有界多个 $`Q`$ 的估计中，因为 $`y\in P`$ 只在距投影 $`z_Q(x)`$ 至多 $`Ch`$ 时参与，后者又距 $`Q`$ 至多 $`Ch`$。平方上确界可由各立方体的平方之和控制。结合占据估计，尺度 $`j,k`$ 的贡献对正规占据的平方积分，至多为上式括号乘 $`CM E_{j+k}`$。$`p\lt 4`$ 时可选 $`\theta`$ 使括号几何衰减。对 $`k`$ 作带几何权重的 Cauchy–Schwarz，再对 $`j,k`$ 求和，由 (4.3) 得到所有正规访问的误差平方和期望有限。粗尺度项 $`B_{j,Q}`$ 直接由 (4.3) 和扩大单元的占据界控制。
 
 $`E_M`$ 的可数并覆盖几乎所有靠岸点。对每个相应的轨道，充分晚的访问正规，故 $`\sum_i e_i^2\lt \infty`$ 几乎必然成立。先去掉有限前缀，再对尾部使用 Cauchy–Schwarz，得到
+
+**(4.4)**
+
 ```math
-\sum_{i\lt n}|e_i|=o(\sqrt n)\quad\text{几乎必然}. \tag{4.4}
+\sum_{i\lt n}|e_i|=o(\sqrt n)\quad\text{几乎必然}.
 ```
 
 ### 4.4 边界维数 $`p=4`$ 的临界估计
@@ -198,17 +219,23 @@ C R^4
 
 只计前 $`n`$ 个访问指标时，扩大单元的有界重叠还给出确定上界 $`Cn`$。记第 $`i`$ 个已指派步的单元为 $`Q_i`$，令 $`j_i=-\log_2\ell(Q_i)`$。
 对任一端点 $`b=0,1`$，按二进阈值分层积分，得到
+
+**(4.5)**
+
 ```math
 \mathbb E\sum_{\substack{i\lt n,\ j=j_i\ge J\\ Q=Q_i,\ i\ {\rm 正规}}}
 \eta_{j,Q}^{\rm far}(X_{i+b})
 \le C\sum_{K\ge0}2^{-K}\min\{n,M2^{2K}\mathcal E_J\}
-\le C\sqrt{nM\mathcal E_J} . \tag{4.5}
+\le C\sqrt{nM\mathcal E_J} .
 ```
 最后一步在 $`2^{2K}\asymp n/(M\mathcal E_J)`$ 处分成两个几何级数。对有限个图可分别使用 (4.5)，并对所得上界求和。
 
 由 (4.3)，$`\mathcal E_J\to0`$。固定 $`M,J`$，粗尺度访问几乎必然有限，在 $`\{\xi\in E_M\}`$ 上非正规步也几乎必然有限。近场及粗糙度项的平方和在该事件上有限。先令 $`n\to\infty`$，再令 $`J\to\infty`$，由 (4.5) 和 Markov 不等式，远场尾部除以 $`\sqrt n`$ 依概率消失于该事件上。最后令 $`M\to\infty`$。对两个端点使用相同的正规性指标并应用 (4.2)，得到
+
+**(4.6)**
+
 ```math
-\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n). \tag{4.6}
+\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n).
 ```
 
 ### 4.5 边界维数 $`p\le3`$ 时的均值与方差
@@ -256,17 +283,21 @@ C\lambda_k^{-1-a/2}(w/h)^{7/4-p/2}.
 
 在 $`2\le d\le5`$ 时取第 4 节的适应法向；在 (1.1) 下也可取第 2 节的最近点法向。令 $`S_0=0`$、$`S_n=\sum_{i=1}^nY_i`$、$`D_n=\log(\delta_0/\delta_n)`$。以上各情形均满足
 
+**(5.1)**
+
 ```math
 \left|\max_{0\le j\le n}D_j-\max_{0\le j\le n}S_j\right|
 \le\max_{j\le n}|D_j-S_j|
-\le\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n). \tag{5.1}
+\le\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n).
 ```
 
 第 4 节控制了截至确定步数 $`n`$ 的误差绝对值之和，这正是五维时 (5.1) 所需的估计。独立同分布和的最大值在这个尺度上又可用末值替换。将前 $`n`$ 个增量反序，得到
 
+**(5.2)**
+
 ```math
 \max_{0\le j\le n}S_j-S_n\ \stackrel{\rm law}{=}\ \max_{0\le j\le n}(-S_j)
-\le\sup_{j\ge0}(-S_j)\lt \infty\quad\text{（右侧几乎必然）}. \tag{5.2}
+\le\sup_{j\ge0}(-S_j)\lt \infty\quad\text{（右侧几乎必然）}.
 ```
 
 末项的有限性来自正漂移与强大数定律。因此左侧之差关于 $`n`$ 一致紧。

@@ -49,8 +49,10 @@ g_n(x')=h_n\sum_l\phi\!\left(\frac{x'-c_{n,l}}{w_n}\right),
 
 因为 $`w_n/R_n=2n^{-(p/2-\gamma)}\to0`$，增大 $`n_0`$ 后，同一尺度的凸起支撑互不相交，所有凸起的支撑都在 $`(-2,2)^k`$ 内。因此 $`0\le g_n\le h_n`$，且 $`\|\nabla g_n\|_\infty\le C\ell_n`$。此外，
 
+**(1)**
+
 ```math
-\sum_{n,l} w_n^k\le C\sum_{n\ge n_0}(w_n/R_n)^k\lt \infty. \tag{1}
+\sum_{n,l} w_n^k\le C\sum_{n\ge n_0}(w_n/R_n)^k\lt \infty.
 ```
 
 右侧的级数尾部随 $`n_0`$ 增大趋于零。
@@ -85,8 +87,10 @@ E=\big\{(x',0):x'\in[-1/2,1/2]^k,\ f(x')=0\big\}\subset\partial\Omega.
 
 对每个 $`x=(x',H)\in\Omega`$，从 $`x`$ 竖直走到平面 $`H=0`$ 的线段与边界相交，故 $`\delta(x)\le H`$。如果 $`x'\in[-1,1]^k`$ 且 $`r_n\le H\lt 2r_n`$，则
 
+**(2)**
+
 ```math
-\frac{\delta(x)}H\le1-\frac{h_n}{2H}\le1-\frac{a_n}{4}. \tag{2}
+\frac{\delta(x)}H\le1-\frac{h_n}{2H}\le1-\frac{a_n}{4}.
 ```
 
 若 $`f(x')\ge h_n`$，竖直走到图形即得 $`\delta(x)\le H-h_n`$。若 $`f(x')\lt h_n`$，则距离 $`R_n`$ 内的一个格点满足 $`f(c_{n,l})\ge g_n(c_{n,l})=h_n`$。连续性给出连接 $`x'`$ 与该格点的线段上一点 $`b'`$，使 $`f(b')=h_n`$。所以
@@ -125,8 +129,10 @@ f(x')\le\left(\sum_{j\ge n}h_j^q\right)^{1/q}\le2h_n.
 
 设 $`x=(x',H)\in\Omega`$ 充分接近 $`E`$，记 $`\delta=\delta(x)`$，并任取一个最近边界点 $`b_x`$。紧致性保证最近点存在。由于 $`\delta\le H`$，且图形部分在边界上包含 $`E`$ 的一个开邻域，$`b_x`$ 属于该图形。存在常数 $`C,\alpha\gt 0`$，使
 
+**(3)**
+
 ```math
-\omega_\Omega^x(E)\le C\,(\delta/H)^\alpha. \tag{3}
+\omega_\Omega^x(E)\le C\,(\delta/H)^\alpha.
 ```
 
 当 $`\delta/H\ge1/4`$ 时，增大 $`C`$ 即可。其余情形下，$`b_x`$ 的高度大于 $`3H/4`$，故布朗运动要在 $`E`$ 靠岸，就须在碰到 $`\partial\Omega`$ 之前离开 $`B(b_x,H/2)`$。对 $`r\gt 0`$，由 $`f`$ 的 Lipschitz 常数至多为一，得到区域外的球 $`B(b_x-r e_d,r/4)`$，其中 $`e_d`$ 为竖直单位向量。若布朗运动从 $`B(b_x,r)`$ 内或其球面开始，则起点与外部球球心相距至多 $`2r`$。同心环域的命中概率公式给出在离开同心的半径 $`3r`$ 球之前命中半径 $`r/4`$ 闭球的概率至少为
@@ -161,16 +167,20 @@ m(\lambda_j),\qquad m(\lambda)=-\tfrac12\,\mathbb E\log(1-\lambda^2U_{1,d}^2/4),
 
 对 $`-\log(1-t U_{1,d}^2/4)`$ 的导数在 $`t\in[\lambda^2,1]`$ 上积分，再使用 $`\mathbb E U_{1,d}^2=1/d`$，得到
 
+**(4)**
+
 ```math
-m-m(\lambda)\ge\frac{1-\lambda^2}{8d}. \tag{4}
+m-m(\lambda)\ge\frac{1-\lambda^2}{8d}.
 ```
 
 鞅 $`M_j=A_j-\sum_{i\lt j}m(\lambda_i)`$ 的增量有界。对任意 $`\eta\gt 0`$，Azuma–Hoeffding 不等式给出 $`\mathbb P(|M_j|\gt \eta j^{1-p})\le2\exp(-c_\eta j^{1-2p})`$。右侧可求和，因此几乎处处 $`M_j=o(j^{1-p})`$。
 
 在 $`\{X_\infty\in E\}`$ 上，$`H_j\to0`$，且当 $`j`$ 充分大时 $`X_j'\in[-1,1]^k`$。取 $`n(j)`$ 使 $`H_j\in[r_{n(j)},2r_{n(j)})`$。由 $`H_j\ge2^{-j}H_0`$ 得 $`n(j)\le j+O(1)`$。根据 (2) 与 (4)，在该事件上，当 $`j`$ 充分大时，漂移亏损至少为 $`c_1(j+1)^{-p}`$，其中 $`c_1\gt 0`$ 为确定常数。求和并应用鞅估计，得到某个 $`c_2\gt 0`$，使得在该事件上几乎处处最终有
 
+**(5)**
+
 ```math
-A_j\le mj-c_2j^{1-p}. \tag{5}
+A_j\le mj-c_2j^{1-p}.
 ```
 
 因为 $`X_j\to\partial\Omega`$，步数停止时刻 $`N_\varepsilon`$ 几乎处处有限。由 $`\delta`$ 的 Lipschitz 常数为一可得 $`\delta(X_{j+1})\ge\delta(X_j)/2`$，从而 $`N_\varepsilon\ge L_\varepsilon/\log 2`$。特别地，$`\varepsilon\downarrow0`$ 时 $`N_\varepsilon\to\infty`$。在 $`\{X_\infty\in E\}`$ 上，对所有充分小的 $`\varepsilon`$ 有 $`\lambda_{N_\varepsilon}\ge\lambda_*`$，于是 $`H_{N_\varepsilon}\le\varepsilon/\lambda_*`$。所以

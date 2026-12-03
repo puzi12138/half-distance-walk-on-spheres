@@ -49,8 +49,10 @@ g_n(x')=h_n\sum_l \phi\!\left(\frac{x'-c_{n,l}}{w_n}\right),
 
 Since $`w_n/R_n=2n^{-(p/2-\gamma)}\to0`$, we may take $`n_0`$ so large that the bumps of any single scale have disjoint supports and all supports lie in $`(-2,2)^k`$. Then $`0\le g_n\le h_n`$ and $`\|\nabla g_n\|_\infty\le C\ell_n`$. Also,
 
+**(1)**
+
 ```math
-\sum_{n,l}w_n^k\le C\sum_{n\ge n_0}(w_n/R_n)^k\lt \infty. \tag{1}
+\sum_{n,l}w_n^k\le C\sum_{n\ge n_0}(w_n/R_n)^k\lt \infty.
 ```
 
 The right-hand tail tends to zero with $`n_0`$.
@@ -79,8 +81,10 @@ E=\big\{(x',0): x'\in[-1/2,1/2]^k,\ f(x')=0\big\}\subset\partial\Omega.
 
 For every $`x=(x',H)\in\Omega`$ we have $`\delta(x)\le H`$, since the vertical segment from $`x`$ to the plane $`H=0`$ meets the boundary. Suppose $`x'\in[-1,1]^k`$ and $`r_n\le H\lt 2r_n`$. Then
 
+**(2)**
+
 ```math
-\frac{\delta(x)}H\le 1-\frac{h_n}{2H}\le 1-\frac{a_n}{4}. \tag{2}
+\frac{\delta(x)}H\le 1-\frac{h_n}{2H}\le 1-\frac{a_n}{4}.
 ```
 
 If $`f(x')\ge h_n`$, the vertical segment to the graph gives $`\delta(x)\le H-h_n`$. Otherwise, a center within distance $`R_n`$ has $`f(c_{n,l})\ge g_n(c_{n,l})=h_n`$. Continuity gives a point $`b'`$ on the segment from $`x'`$ to that center with $`f(b')=h_n`$. Therefore
@@ -119,8 +123,10 @@ By (1) and a union bound, choose $`n_0`$ so large that the probability of hittin
 
 Let $`x=(x',H)\in\Omega`$ be sufficiently close to $`E`$, let $`\delta=\delta(x)`$, and choose any closest boundary point $`b_x`$. Such a point exists by compactness. It belongs to the graph patch, since $`\delta\le H`$ and the patch contains an open neighborhood of $`E`$ in $`\partial\Omega`$. There are constants $`C,\alpha\gt 0`$ with
 
+**(3)**
+
 ```math
-\omega_\Omega^x(E)\le C\,(\delta/H)^\alpha. \tag{3}
+\omega_\Omega^x(E)\le C\,(\delta/H)^\alpha.
 ```
 
 For $`\delta/H\ge 1/4`$ the bound follows by enlarging $`C`$. Otherwise the height of $`b_x`$ exceeds $`3H/4`$, so an exit at $`E`$ requires leaving $`B(b_x,H/2)`$ before hitting $`\partial\Omega`$. For $`r\gt 0`$, the $`1`$-Lipschitz property of $`f`$ gives an exterior ball $`B(b_x-r e_d,r/4)`$, where $`e_d`$ is the vertical unit vector. Every Brownian starting point in $`B(b_x,r)`$, or on its boundary, is within distance $`2r`$ of the exterior ball's center. The concentric annulus formula gives probability at least
@@ -155,16 +161,20 @@ m(\lambda_j),\qquad m(\lambda)=-\tfrac12\,\mathbb E\log(1-\lambda^2U_{1,d}^2/4),
 
 Integrating the derivative of $`-\log(1-t U_{1,d}^2/4)`$ over $`t\in[\lambda^2,1]`$, and using $`\mathbb E U_{1,d}^2=1/d`$, gives
 
+**(4)**
+
 ```math
-m-m(\lambda)\ge \frac{1-\lambda^2}{8d}. \tag{4}
+m-m(\lambda)\ge \frac{1-\lambda^2}{8d}.
 ```
 
 The martingale $`M_j=A_j-\sum_{i\lt j}m(\lambda_i)`$ has bounded differences. For each $`\eta\gt 0`$, the Azuma–Hoeffding bound gives $`\mathbb P(|M_j|\gt \eta j^{1-p})\le 2\exp(-c_\eta j^{1-2p})`$. These bounds are summable, hence $`M_j=o(j^{1-p})`$ almost surely.
 
 On $`\{X_\infty\in E\}`$, eventually $`H_j\to0`$ and $`X_j'\in[-1,1]^k`$. Choose $`n(j)`$ with $`H_j\in[r_{n(j)},2r_{n(j)})`$. Since $`H_j\ge 2^{-j}H_0`$, we have $`n(j)\le j+O(1)`$. By (2) and (4), for some deterministic $`c_1\gt 0`$ the drift deficit is at least $`c_1(j+1)^{-p}`$ eventually on this event. By summation and the martingale estimate there is $`c_2\gt 0`$ such that, eventually almost surely on the event,
 
+**(5)**
+
 ```math
-A_j\le mj-c_2j^{1-p}. \tag{5}
+A_j\le mj-c_2j^{1-p}.
 ```
 
 The step-count stopping times $`N_\varepsilon`$ are finite almost surely since $`X_j\to\partial\Omega`$. The $`1`$-Lipschitz property of $`\delta`$ gives $`\delta(X_{j+1})\ge\delta(X_j)/2`$, so $`N_\varepsilon\ge L_\varepsilon/\log 2`$. In particular $`N_\varepsilon\to\infty`$ as $`\varepsilon\downarrow0`$. On $`\{X_\infty\in E\}`$, for all sufficiently small $`\varepsilon`$ we have $`\lambda_{N_\varepsilon}\ge\lambda_*`$ and therefore $`H_{N_\varepsilon}\le\varepsilon/\lambda_*`$. It follows that

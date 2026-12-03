@@ -33,8 +33,10 @@ For every fixed interior start in a bounded $`C^1`$ domain of dimension five, $`
 
 **3.** In every dimension the same conclusion holds if the inward unit normal has a uniform nondecreasing modulus $`\vartheta`$ satisfying
 
+**(1.1)**
+
 ```math
-\int_{e^{-t}}^1\vartheta(u)\,\frac{du}{u}=o(\sqrt t)\qquad(t\to\infty). \tag{1.1}
+\int_{e^{-t}}^1\vartheta(u)\,\frac{du}{u}=o(\sqrt t)\qquad(t\to\infty).
 ```
 
 Only small distances matter in this definition. Extend the modulus boundedly up to one if necessary. Under (1.1), $`\mathbb E N_\varepsilon=L/m+o(\sqrt L)`$ and $`\mathrm{Var}N_\varepsilon=(s^2/m^3)L+o(L)`$. A Dini modulus, $`\int_0^1\vartheta(u)\,du/u\lt \infty`$, gives $`\mathbb E N_\varepsilon=L/m+O(1)`$ and a variance remainder $`O(\sqrt L)`$. This covers every $`C^{1,\alpha}`$ boundary with $`0\lt \alpha\le1`$.
@@ -51,24 +53,30 @@ The distance is 1-Lipschitz, so $`\delta_{i+1}/\delta_i\in[1/2,3/2]`$. For $`x\i
 
 Write $`r=\delta(x)`$, $`y=x+ru/2`$. Use the tangent chart at $`b`$ with vertical axis $`\nu_b`$. By compactness of the $`C^1`$ boundary a fixed finite collection of chart neighborhoods and a common smaller radius suffice. Within $`Cr`$ the graph has height at most $`Cr\vartheta(Cr)`$ from this plane, by integrating its gradient from $`b`$. All nearest points to $`y`$ are within $`3r`$ of $`b`$. The graph point vertically above the plane foot gives an upper distance bound, and comparison with any minimizing graph point gives the lower bound. The signed height of $`y`$ is $`r(1+u\cdot\nu_b/2)\ge r/2`$. Consequently, uniformly for small $`r`$ and all $`u`$,
 
+**(2.1)**
+
 ```math
-\left|\delta(y)/r-(1+u\cdot\nu_b/2)\right|\le C\vartheta(Cr). \tag{2.1}
+\left|\delta(y)/r-(1+u\cdot\nu_b/2)\right|\le C\vartheta(Cr).
 ```
 
 This estimate holds for each minimizing point. More generally, for any $`\mathcal F_i`$-measurable choice of unit vectors $`\nu_i`$, the variables $`Y_{i+1}=-\log(1+U_{i+1}\cdot\nu_i/2)`$ are independent with common law $`Y`$. Their conditional laws given $`\mathcal F_i`$ are fixed by rotation invariance. Iteration also makes every finite block after time $`j`$ independent of $`\mathcal F_j`$. Let $`e_i=-\log(\delta_{i+1}/\delta_i)-Y_{i+1}`$.
 
 For any fixed $`0\lt a\lt 1`$, strict concavity gives $`\mathbb E(1+U_d/2)^a\lt 1`$. Formula (2.1) gives a collar $`r\le r_0`$ on which $`\mathbb E_x\delta_1^a\le\rho r^a`$ for some $`\rho\lt 1`$. In fact there are $`C\lt \infty`$ and $`q_0\lt 1`$ such that, uniformly over all interior starts,
 
+**(2.2)**
+
 ```math
-\mathbb E_x\delta_n^a\le Cq_0^n\delta(x)^a. \tag{2.2}
+\mathbb E_x\delta_n^a\le Cq_0^n\delta(x)^a.
 ```
 
 Indeed, $`v(x)=\min(1,(\delta(x)/r_0)^a)`$ satisfies $`Pv\le v`$ for the one-step transition $`P`$. Up to entrance in $`\{\delta\le r_0/2\}`$, each conditional mean squared displacement is at least $`r_0^2/16`$. Applying the squared-increment identity to the bounded vector martingale stopped at entrance or after $`n`$ steps gives an expected entrance time at most $`16\mathrm{diam}(D)^2/r_0^2`$. Choose $`T`$ so that entrance by $`T`$ has probability at least $`1/2`$ from all starts. In the collar $`P^T v\le Pv\le\rho v`$. Outside it, superharmonicity after entrance yields $`P^T v\le1-(1-2^{-a})/2`$. Iteration and comparability of $`v`$ to $`\delta^a`$ prove (2.2).
 
 The $`a`$-powers of all step lengths have finite expected sum. The walk thus converges almost surely, with boundary limit $`\xi`$, and subadditivity gives
 
+**(2.3)**
+
 ```math
-\mathbb E_x|\xi-x|^a\le C\delta(x)^a. \tag{2.3}
+\mathbb E_x|\xi-x|^a\le C\delta(x)^a.
 ```
 
 Realize the steps by successively stopping Brownian motion on the spheres of radius $`\delta_i/2`$. Their exit times increase to a limit at most the exit time from $`D`$, which is finite almost surely. Brownian continuity and $`\xi\in\partial D`$ force equality. This proves the assertion about harmonic measure and also gives $`X_{N_\varepsilon}\to\xi`$ almost surely since $`N_\varepsilon\ge L/\log2`$.
@@ -77,8 +85,10 @@ For the nearest-point choice of $`\nu_i`$, (2.1) and Lipschitz continuity of the
 
 For the quantitative assertion, choose $`\lambda\gt 0`$ small so that (2.2) gives $`\mathbb P(\delta_n\gt e^{-\lambda n})\le C e^{-cn}`$. There is an index $`J`$ with exponential upper tail beyond which $`\delta_n\le e^{-\lambda n}`$ and (2.1) applies. Thus
 
+**(2.4)**
+
 ```math
-\sum_{i\lt n}|e_i|\le C J+C\sum_{i\lt n}\vartheta(Ce^{-\lambda i}). \tag{2.4}
+\sum_{i\lt n}|e_i|\le C J+C\sum_{i\lt n}\vartheta(Ce^{-\lambda i}).
 ```
 
 The deterministic sum is $`o(\sqrt n)`$ under (1.1), by monotonicity and the integral test, and bounded under the Dini condition. Moreover $`\mathbb P(N_\varepsilon\gt n)\le\mathbb P(\delta_n\gt \varepsilon)\le C\exp(aL-cn)`$, so $`\mathbb E N_\varepsilon^v=O((1+L)^v)`$ for each $`v\gt 0`$. For $`N=N_\varepsilon`$, (2.4) yields $`\|\sum_{i\lt N}e_i\|_2=o(\sqrt L)`$ under (1.1), since the deterministic sum is bounded by $`C_\eta+\eta\sqrt n`$ for every $`\eta\gt 0`$. Its norm is $`O(1)`$ under Dini.
@@ -115,24 +125,30 @@ Taking the graph point above $`z`$ bounds the possible lengthening by $`|f(z)-A_
  \left(C\sum_{k\ge0}|D_{j+k}(y)|/h-c|y-z|^2/h^2\right)_+ .
 ```
 Here $`CQ`$ is a fixed dilate covering all $`y`$ under consideration. The telescoping expansion $`f=f_h+\sum_{k\ge0}D_{j+k}`$ converges uniformly. Taylor's formula gives
+
+**(4.1)**
+
 ```math
  |\delta(x)-H_Q(x)|/h\le C B_{j,Q}+C \eta_{j,Q}(x).
- \tag{4.1}
 ```
 The affine identity $`H_Q(X_{n+1})-H_Q(X_n)=\delta(X_n)\nu_Q\cdot U_{n+1}/2`$ and the lower bound $`1/2`$ on the flat and true distance ratios show that the absolute log-increment error is bounded by
+
+**(4.2)**
+
 ```math
  C\big(B_{j,Q}+\eta_{j,Q}(X_n)+\eta_{j,Q}(X_{n+1})\big).
- \tag{4.2}
 ```
 For deep steps one can use an arbitrary adapted unit vector. Such steps are almost surely finite in number by the exponential tail estimate for $`\delta(X_n)`$.
 
 ### 4.1 Dyadic square energies
 
 With $`w=2^{-l}`$, let $`P`$ range over the $`w`$-cubes and put $`b_{l,P}=w^{-1}\sup_P |D_l|`$ and $`E_l=\sum_P w^p b_{l,P}^2`$. Then
+
+**(4.3)**
+
 ```math
  \sum_{l\ge0} E_l+\sum_{j\ge0}\sum_Q h^p B_{j,Q}^2
  \le C \|\nabla f\|_2^2.
- \tag{4.3}
 ```
 For the first sum, scaled local $`W^{s,2}`$ embedding for any integer $`s\gt p/2`$ bounds $`w^p b_{l,P}^2`$ by $`C\sum_{|\alpha|\le s}w^{2|\alpha|-2}\int_P|\partial^\alpha D_l|^2`$. The Fourier multiplier of $`D_l`$ is $`\widehat\varphi(w\xi/2)-\widehat\varphi(w\xi)`$, of order $`O(|w\xi|^2)`$ at zero by evenness and rapidly decaying at infinity. After factoring $`|\xi|^2`$, the sum of the scaled squared multipliers in $`l`$ is uniformly bounded by geometric series at $`|w\xi|\lessgtr1`$. For the second sum, apply the same local embedding to $`D^2f_h`$ on $`CQ`$, using bounded overlap. Here the factored multiplier squared is bounded by $`C|h\xi|^{2|\alpha|+2}|\widehat\varphi(h\xi)|^2`$, again dyadically summable. Plancherel proves (4.3).
 
@@ -148,8 +164,10 @@ Choose positive weights $`\lambda_k\asymp 2^{-\theta k}`$ of sum one, with $`\th
 ```
 Since $`p\lt 4`$, take $`\theta`$ small enough for the parentheses to decay geometrically, and apply Cauchy's inequality across $`k`$ with a weight whose inverse growth is slower than that decay. Then sum over $`j,k`$ using (4.3). The result is a finite expected sum of squared errors over all regular visits, including the coarse $`B_{j,Q}`$ term. On $`\{\xi\in E_M\}`$, late visits are regular. Taking the countable union of $`E_M`$ gives square summability along almost every path. Dropping a finite prefix and applying Cauchy–Schwarz to the tail gives
 
+**(4.4)**
+
 ```math
-\sum_{i\lt n}|e_i|=o(\sqrt n)\quad\text{almost surely}. \tag{4.4}
+\sum_{i\lt n}|e_i|=o(\sqrt n)\quad\text{almost surely}.
 ```
 
 ### 4.4 Critical boundary dimension $`p=4`$
@@ -169,16 +187,21 @@ where $`\gamma_s\asymp 2^{-\theta s}`$ has sum one and $`0\lt \theta\lt 1`$. Thi
 ```
 As above each $`P`$ only occurs for at most $`C`$ choices of $`Q`$ at fixed $`j`$. Sum over $`Q,P`$, then $`j\ge J`$ and $`0\le k\le K`$, using the density bound and the geometric factor. Writing $`\mathcal E_J=\sum_{l\ge J}E_l`$, the expected total regular occupation above $`t_K`$ at scales $`j\ge J`$ is at most $`CM2^{2K}\mathcal E_J`$. Restricting to the first $`n`$ steps also bounds the count by $`Cn`$ by overlap. For each assigned step let $`Q_i`$ be its cube and $`j_i=-\log_2\ell(Q_i)`$.
 For either endpoint $`b=0,1`$, layer cake on these dyadic thresholds yields
+
+**(4.5)**
+
 ```math
  \mathbb E\sum_{\substack{i\lt n,\ j=j_i\ge J\\Q=Q_i\\ \text{regular}}}
  \eta^{\rm far}_{j,Q}(X_{i+b})
  \le C\sum_{K\ge0}2^{-K}\min(n,M2^{2K}\mathcal E_J)
- \le C\sqrt{n M \mathcal E_J}. \tag{4.5}
+ \le C\sqrt{n M \mathcal E_J}.
 ```
 For fixed $`M`$, the normalized tail can therefore be made arbitrarily small in probability by increasing $`J`$. Finite $`j\lt J`$ give almost surely finitely many visits, and irregular visits are eventually absent on $`\{\xi\in E_M\}`$. Taking $`M`$ large gives unconditional convergence of the normalized sum to zero in probability because $`\mathbb P(\xi\notin E_M)\to0`$. The near and coarse terms are negligible pathwise. Applying this argument to each endpoint with the common regularity event proves
 
+**(4.6)**
+
 ```math
-\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n). \tag{4.6}
+\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n).
 ```
 
 ### 4.5 Mean and variance when $`p\le3`$
@@ -226,17 +249,21 @@ Let $`n\to\infty`$ and then $`J\to\infty`$ to obtain $`o(\sqrt n)`$ in $`L^2`$. 
 
 Use the adapted normals constructed in §4 for $`2\le d\le5`$, or the nearest-point normals from §2 under (1.1). Define $`S_0=0`$, $`S_n=\sum_{i=1}^nY_i`$, and $`D_n=\log(\delta_0/\delta_n)`$. In all these cases
 
+**(5.1)**
+
 ```math
 \left|\max_{0\le j\le n}D_j-\max_{0\le j\le n}S_j\right|
 \le\max_{j\le n}|D_j-S_j|
-\le\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n). \tag{5.1}
+\le\sum_{i\lt n}|e_i|=o_{\mathbb P}(\sqrt n).
 ```
 
 The absolute error sum through deterministic $`n`$ in §4 is what permits (5.1) in dimension five. The maximum of the i.i.d. sum can itself be replaced by its last value on this scale. By reversing the first $`n`$ increments,
 
+**(5.2)**
+
 ```math
 \max_{0\le j\le n}S_j-S_n\ \stackrel{\rm law}{=}\ \max_{0\le j\le n}(-S_j)
-\le \sup_{j\ge0}(-S_j)\lt \infty\quad\text{almost surely on the right}. \tag{5.2}
+\le \sup_{j\ge0}(-S_j)\lt \infty\quad\text{almost surely on the right}.
 ```
 
 The last inequality follows from positive drift and the strong law. Thus the difference on the left is tight uniformly in $`n`$.
